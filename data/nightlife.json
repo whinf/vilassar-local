@@ -1,0 +1,60 @@
+{
+ "data": [
+  {
+   "address": "cami del mig num 4",
+   "cuisine": "",
+   "group": "night",
+   "hours": "",
+   "km": "",
+   "lat": 41.505239,
+   "lon": 2.369866,
+   "name": "CoCo Room",
+   "osm": "",
+   "phone": "+34 685 829 239",
+   "ref": "",
+   "src": [
+    "meta"
+   ],
+   "type": "nightclub",
+   "web": "http://www.cocoroomclub.com/"
+  },
+  {
+   "address": "Carrer Vidal i Barraquer, 24",
+   "cuisine": "",
+   "group": "night",
+   "hours": "",
+   "km": "",
+   "lat": 41.515639,
+   "lon": 2.362522,
+   "name": "Dry Law Wine & Cocktail Bar",
+   "osm": "",
+   "phone": "+34 692 976 752",
+   "ref": "",
+   "src": [
+    "BrightQuery",
+    "meta"
+   ],
+   "type": "cocktail_bar",
+   "web": "https://www.drylaw.cat/"
+  },
+  {
+   "address": "Carrer de Manuel Moreno, 15",
+   "cuisine": "",
+   "group": "night",
+   "hours": "",
+   "km": "",
+   "lat": 41.516282,
+   "lon": 2.35925,
+   "name": "El Casinet Sala De Ball",
+   "osm": "",
+   "phone": "",
+   "ref": "",
+   "src": [
+    "meta"
+   ],
+   "type": "music_venue",
+   "web": "https://www.facebook.com/265318103323395"
+  }
+ ],
+ "fetched": "2026-11-25T11:02:33+01:00"
+}

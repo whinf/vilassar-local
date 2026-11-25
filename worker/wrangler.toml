@@ -1,0 +1,23 @@
+# Worker del tauler veïnal (Cloudflare Workers + D1). Ver README.md.
+name = "vilassar-board"
+main = "src/index.js"
+compatibility_date = "2026-10-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "vilassar-board"
+database_id = "PENDIENTE"  # lo imprime `npx wrangler d1 create vilassar-board`
+
+[vars]
+ALLOWED_ORIGINS = "https://vilassar.horaverda.es,http://localhost:8005"
+SITE_URL = "https://vilassar.horaverda.es"
+FROM_NAME = "Tauler veïnal de Vilassar de Dalt"
+# URL pública de este worker (la da `npx wrangler deploy`); la usa el cron para los enlaces de los correos.
+API_URL = "https://vilassar-board.chatcerdanyola.workers.dev"
+
+[triggers]
+crons = ["17 3 * * *"]
+
+# Secretos (npx wrangler secret put NOMBRE):
+#   TURNSTILE_SECRET, GMAIL_CLIENT_ID, GMAIL_CLIENT_SECRET, GMAIL_REFRESH_TOKEN,
+#   GMAIL_FROM, ADMIN_KEY, ADMIN_EMAIL, IP_SALT

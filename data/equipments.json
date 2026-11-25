@@ -1,0 +1,435 @@
+{
+ "data": [
+  {
+   "address": "Pl. Vila",
+   "cat": "Administració pública",
+   "cp": "08339",
+   "lat": "42.00118579",
+   "lon": "2.28365711",
+   "name": "Ajuntament de Vilassar de Dalt",
+   "phone": "937539800",
+   "sub": "Ens locals"
+  },
+  {
+   "address": "NA",
+   "cat": "Cultura",
+   "cp": "08339",
+   "lat": "41.520683742",
+   "lon": "2.357609805",
+   "name": "ARXIU MUNICIPAL DE VILASSAR DE DALT",
+   "phone": "936931421",
+   "sub": "Arxius"
+  },
+  {
+   "address": "Plaça Miquel Martí i Pol, 6",
+   "cat": "Cultura",
+   "cp": "08339",
+   "lat": "41.5184209060242",
+   "lon": "2.35838410874646",
+   "name": "BIBLIOTECA CAN MANYER",
+   "phone": "937530952",
+   "sub": "Biblioteques"
+  },
+  {
+   "address": "Carrer Marquès de Barberà, 9",
+   "cat": "Cultura",
+   "cp": "08339",
+   "lat": "41.519278237",
+   "lon": "2.356706583",
+   "name": "CENTRE DE DOCUMENTACIÓ DEL PARC DE LA SERRALADA LITORAL",
+   "phone": "937507488",
+   "sub": "Biblioteques"
+  },
+  {
+   "address": "Carrer Francesc I Benet Artigas, 22",
+   "cat": "Cultura",
+   "cp": "08339",
+   "lat": "41.5173711",
+   "lon": "2.3573318",
+   "name": "CASAL POPULAR DE VILASSAR DE DALT",
+   "phone": "937530696",
+   "sub": "Centres culturals: ateneus, centres cívics i cases de cultura"
+  },
+  {
+   "address": "Carrer Pi, 9",
+   "cat": "Cultura",
+   "cp": "08339",
+   "lat": "41.5142166",
+   "lon": "2.3632008",
+   "name": "CENTRE RECREATIU L'ALIANÇA DE VILASSAR DE DALT",
+   "phone": "937530372",
+   "sub": "Centres culturals: ateneus, centres cívics i cases de cultura"
+  },
+  {
+   "address": "Carrer Mestre Viladrosa, 56",
+   "cat": "Cultura",
+   "cp": "08339",
+   "lat": "41.512027",
+   "lon": "2.35959",
+   "name": "CENTRE VILASSARENC",
+   "phone": "667285965",
+   "sub": "Centres culturals: ateneus, centres cívics i cases de cultura"
+  },
+  {
+   "address": "Plaça Del Teatre, 3",
+   "cat": "Cultura",
+   "cp": "08339",
+   "lat": "41.5132248",
+   "lon": "2.3622582",
+   "name": "TEATRE LA MASSA",
+   "phone": "937509090",
+   "sub": "Espais escènics i musicals"
+  },
+  {
+   "address": "NA",
+   "cat": "Cultura",
+   "cp": "08339",
+   "lat": "41.519542",
+   "lon": "2.3563525",
+   "name": "MUSEU ARXIU DE VILASSAR DE DALT",
+   "phone": "937507488",
+   "sub": "Museus, col·leccions i centres d'interpretació"
+  },
+  {
+   "address": "NA",
+   "cat": "Cultura",
+   "cp": "08339",
+   "lat": "41.519542",
+   "lon": "2.3563525",
+   "name": "MUSEU ARXIU DE VILASSAR DE DALT. FORNS ROMANS - RECINTE ARQUEOLÒGIC DELS FORNS ROMANS DE VILASSAR",
+   "phone": "937507488",
+   "sub": "Museus, col·leccions i centres d'interpretació"
+  },
+  {
+   "address": "c. Abat Oliba/c. Dr. Turró",
+   "cat": "Educació. Formació",
+   "cp": "08339",
+   "lat": "41.520418",
+   "lon": "2.356738",
+   "name": "Llar d'infants Can Roura",
+   "phone": "937531504",
+   "sub": "Educació infantil de 1r cicle (EINF1C)"
+  },
+  {
+   "address": "c. Pius XII, 26-28",
+   "cat": "Educació. Formació",
+   "cp": "08339",
+   "lat": "41.513088",
+   "lon": "2.360175",
+   "name": "Escola Francesc Macià",
+   "phone": "937539848",
+   "sub": "Educació infantil de 2n cicle (EINF2C)"
+  },
+  {
+   "address": "c. Mare Àngela Perera, 4",
+   "cat": "Educació. Formació",
+   "cp": "08339",
+   "lat": "41.516565",
+   "lon": "2.358354",
+   "name": "La Immaculada",
+   "phone": "937532958",
+   "sub": "Educació infantil de 2n cicle (EINF2C)"
+  },
+  {
+   "address": "c. Sant Antoni, 32/c. Clapès",
+   "cat": "Educació. Formació",
+   "cp": "08339",
+   "lat": "41.517018",
+   "lon": "2.360598",
+   "name": "Sant Jordi",
+   "phone": "937531203",
+   "sub": "Educació infantil de 2n cicle (EINF2C)"
+  },
+  {
+   "address": "c. Rafart, 5",
+   "cat": "Educació. Formació",
+   "cp": "08339",
+   "lat": "41.520915",
+   "lon": "2.360767",
+   "name": "Institut Jaume Almera",
+   "phone": "937531461",
+   "sub": "Educació secundària obligatòria (ESO)"
+  },
+  {
+   "address": "Plaça de la Vila, 1",
+   "cat": "Emergències. Seguretat",
+   "cp": "08339",
+   "lat": "41.517043174",
+   "lon": "2.358373467",
+   "name": "Policia Local de Vilassar de Dalt",
+   "phone": "93 753 98 38",
+   "sub": "Policies Locals"
+  },
+  {
+   "address": "C. Salvador Albert i Riera, 6, Vilassar de Dalt",
+   "cat": "Esports. Lleure",
+   "cp": "08339",
+   "lat": "41.5156107053547",
+   "lon": "2.37145064810076",
+   "name": "CAMP MUNICIPAL DE FUTBOL VALLMORENA",
+   "phone": "937539800",
+   "sub": "Instal·lacions esportives"
+  },
+  {
+   "address": "C. Joan Maragall, 34, Vilassar de Dalt",
+   "cat": "Esports. Lleure",
+   "cp": "08339",
+   "lat": "41.5119351590118",
+   "lon": "2.35830435561413",
+   "name": "EDIFICI JOAN MARAGALL",
+   "phone": "",
+   "sub": "Instal·lacions esportives"
+  },
+  {
+   "address": "C. Sants Màrtirs, 14-16, Vilassar de Dalt",
+   "cat": "Esports. Lleure",
+   "cp": "08339",
+   "lat": "41.5191228715446",
+   "lon": "2.35666334558743",
+   "name": "PAVELLÓ ESPORTIU CAN BANÚS",
+   "phone": "",
+   "sub": "Instal·lacions esportives"
+  },
+  {
+   "address": "C. Marquès de Barbarà, 11, Vilassar de Dalt",
+   "cat": "Esports. Lleure",
+   "cp": "08339",
+   "lat": "41.5196794859634",
+   "lon": "2.35633423998",
+   "name": "PISCINES MUNICIPALS",
+   "phone": "600320910",
+   "sub": "Instal·lacions esportives"
+  },
+  {
+   "address": "Av. Santa Maria, 71, Vilassar de Dalt",
+   "cat": "Esports. Lleure",
+   "cp": "08339",
+   "lat": "41.510925396586",
+   "lon": "2.35975232507539",
+   "name": "PISTA D'ATLETISME MUNICIPAL CASILDA ARNAIZ",
+   "phone": "",
+   "sub": "Instal·lacions esportives"
+  },
+  {
+   "address": "C. Marquès de Barbarà, 16, Vilassar de Dalt",
+   "cat": "Esports. Lleure",
+   "cp": "08339",
+   "lat": "41.5192747140844",
+   "lon": "2.35643412960985",
+   "name": "PISTES POLIESPORTIVES CAN BANÚS",
+   "phone": "",
+   "sub": "Instal·lacions esportives"
+  },
+  {
+   "address": "C. Mestra Viladrosa, 56, Vilassar de Dalt",
+   "cat": "Esports. Lleure",
+   "cp": "08339",
+   "lat": "41.5180722427203",
+   "lon": "2.35885495299376",
+   "name": "ROCÒDROM GERMANS ESTORACH",
+   "phone": "",
+   "sub": "Instal·lacions esportives"
+  },
+  {
+   "address": "C. Salmero, 6, Vilassar de Dalt",
+   "cat": "Esports. Lleure",
+   "cp": "08339",
+   "lat": "41.5126298295643",
+   "lon": "2.36011900613825",
+   "name": "SKATEPARK LES ESCOLES",
+   "phone": "",
+   "sub": "Instal·lacions esportives"
+  },
+  {
+   "address": "C. Joan Oliver, 41, Vilassar de Dalt",
+   "cat": "Esports. Lleure",
+   "cp": "08339",
+   "lat": "41.5176744211357",
+   "lon": "2.3683506491271",
+   "name": "ÀREA D'ACTIVITAT FÍSICA DEL VEÏNAT LA FORNACA",
+   "phone": "",
+   "sub": "Instal·lacions esportives"
+  },
+  {
+   "address": "Mestra Viladrosa",
+   "cat": "Justícia",
+   "cp": "08339",
+   "lat": "41.5174081",
+   "lon": "2.358864",
+   "name": "Oficina de Justícia de Vilassar de Dalt",
+   "phone": "937531607",
+   "sub": "Jutjats de pau"
+  },
+  {
+   "address": "Carrer de la Mestra Viladrosa, 44",
+   "cat": "Llengua. Comunicació",
+   "cp": "08339",
+   "lat": "41.517777264",
+   "lon": "2.358065461",
+   "name": "Oficina de Català de Vilassar de Dalt (OC)",
+   "phone": "93 753 36 05",
+   "sub": "Oficines de català"
+  },
+  {
+   "address": "C.  Camí de Mataró, 10",
+   "cat": "Serveis socials bàsics",
+   "cp": "08339",
+   "lat": "41.51694253",
+   "lon": "2.36280819",
+   "name": "Unitat Bàsica d'Atenció Social Primària. Ajuntament de Vilassar de Dalt",
+   "phone": "937531111",
+   "sub": "Servei bàsic d'atenció social"
+  },
+  {
+   "address": "Pça.de la Vila, 1",
+   "cat": "Serveis socials bàsics",
+   "cp": "08339",
+   "lat": "41.5170639",
+   "lon": "2.3585171",
+   "name": "Servei d'Atenció Domiciliària. Ajuntament de Vilassar de Dalt",
+   "phone": "937509016",
+   "sub": "Servei d'ajuda a domicili"
+  },
+  {
+   "address": "C.  Rafart, 2",
+   "cat": "Serveis socials bàsics",
+   "cp": "08339",
+   "lat": "41.51936042",
+   "lon": "2.36093926",
+   "name": "Casal de Dia",
+   "phone": "937507135",
+   "sub": "Servei de suport als serveis socials bàsics"
+  },
+  {
+   "address": "C.  Camí Elena, 5",
+   "cat": "Serveis socials bàsics",
+   "cp": "08339",
+   "lat": "41.51446413",
+   "lon": "2.36414073",
+   "name": "Ferrer for food",
+   "phone": "934222947",
+   "sub": "Servei de suport als serveis socials bàsics"
+  },
+  {
+   "address": "C.  Manuel Moreno, 30, bxs.",
+   "cat": "Serveis socials bàsics",
+   "cp": "08339",
+   "lat": "41.51628174",
+   "lon": "2.35898944",
+   "name": "Distribució d'aliments Parròquia Sant Genís en Vilssar de Dalt",
+   "phone": "676991774",
+   "sub": "Servei de suport als serveis socials bàsics (Distribució d'aliments)"
+  },
+  {
+   "address": "C.  Àngel Guimerà, 57",
+   "cat": "Serveis socials especialitzats",
+   "cp": "08339",
+   "lat": "41.51880141",
+   "lon": "2.35458207",
+   "name": "Llar Residència per a Persones amb Discapacitat Intel·lectual Torremar",
+   "phone": "937507876",
+   "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
+  },
+  {
+   "address": "C.  Avi Riera, 5, 3er",
+   "cat": "Serveis socials especialitzats",
+   "cp": "08339",
+   "lat": "41.52041221",
+   "lon": "2.35558897",
+   "name": "Llar-residència Can Roure",
+   "phone": "937508610",
+   "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
+  },
+  {
+   "address": "C.  Rafael de Casanovas, 15, bxs",
+   "cat": "Serveis socials especialitzats",
+   "cp": "08339",
+   "lat": "41.51667321",
+   "lon": "2.3617139",
+   "name": "Llar-residència Mª Antonia Besora de Balaguer",
+   "phone": "937507203",
+   "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
+  },
+  {
+   "address": "C.  Àngel Guimerà, 57",
+   "cat": "Serveis socials especialitzats",
+   "cp": "08339",
+   "lat": "41.51880141",
+   "lon": "2.35458207",
+   "name": "Servei de Terapia Ocupacional Torremar",
+   "phone": "937507876",
+   "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
+  },
+  {
+   "address": "C.  Rafael Casanovas, 14",
+   "cat": "Serveis socials especialitzats",
+   "cp": "08339",
+   "lat": "41.51439532",
+   "lon": "2.36030018",
+   "name": "Servei de teràpia ocupacional Adolf Goday i Prats per a persones amb disminució",
+   "phone": "937507116",
+   "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
+  },
+  {
+   "address": "C.  Rafael Casanovas, 14",
+   "cat": "Serveis socials especialitzats",
+   "cp": "08339",
+   "lat": "41.51439532",
+   "lon": "2.36030018",
+   "name": "Servei ocupacional d'inserció Adolf Goday i Prats per a persones amb disminució",
+   "phone": "937507116",
+   "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
+  },
+  {
+   "address": "C.  Torrent Daniel, s/n",
+   "cat": "Serveis socials especialitzats",
+   "cp": "08339",
+   "lat": "41.5209868",
+   "lon": "2.3577706",
+   "name": "Residència Can Tarrida",
+   "phone": "937508756",
+   "sub": "Serveis adreçats a persones amb problemàtica social derivada de malaltia mental"
+  },
+  {
+   "address": "Av. Santa Maria, 18-20",
+   "cat": "Serveis socials especialitzats",
+   "cp": "08339",
+   "lat": "41.51332049",
+   "lon": "2.35852261",
+   "name": "Centre Privat d'Atenció Diürna",
+   "phone": "937539850",
+   "sub": "Serveis adreçats a persones grans amb dependència o risc social"
+  },
+  {
+   "address": "Av. Santa Maria, 18-20",
+   "cat": "Serveis socials especialitzats",
+   "cp": "08339",
+   "lat": "41.51332049",
+   "lon": "2.35852261",
+   "name": "Hospital de Sant Pere",
+   "phone": "937539850",
+   "sub": "Serveis adreçats a persones grans amb dependència o risc social"
+  },
+  {
+   "address": "Camí de Can Pons 21",
+   "cat": "Societat. Ciutadania. Famílies",
+   "cp": "08339",
+   "lat": "41.51323203",
+   "lon": "2.36032537",
+   "name": "Vilassar de Dalt - Servei de Joventut",
+   "phone": "937507919",
+   "sub": "Serveis d'Informació Juvenil"
+  },
+  {
+   "address": "de Miquel Martí i Pol",
+   "cat": "Tecnologia. Innovació",
+   "cp": "08339",
+   "lat": "41.518404814",
+   "lon": "2.35891169",
+   "name": "Punt TIC - Biblioteca Can Manyer",
+   "phone": "93 753 09 52",
+   "sub": "Punt TIC"
+  }
+ ],
+ "fetched": "2026-11-25T11:02:33+01:00"
+}

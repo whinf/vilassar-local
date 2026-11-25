@@ -1,0 +1,39 @@
+{
+ "data": {
+  "events": [
+   {
+    "category": "Teatre i dansa",
+    "end": "2026-11-28",
+    "free": false,
+    "place": "La Massa Teatre",
+    "source": "gencat",
+    "start": "2026-11-28",
+    "time": "18.30 h Durada aproximada: 50 minuts",
+    "title": "Mular (o la gran captura)",
+    "url": ""
+   },
+   {
+    "category": "Teatre i dansa",
+    "end": "2026-12-12",
+    "free": false,
+    "place": "La Massa Teatre",
+    "source": "gencat",
+    "start": "2026-12-12",
+    "time": "18.30 h",
+    "title": "Tumbalafusta",
+    "url": ""
+   }
+  ],
+  "permanent": [
+   {
+    "category": "Exposicions",
+    "free": false,
+    "place": "Museu Arxiu de Vilassar de Dalt",
+    "source": "gencat",
+    "title": "Museu Arxiu Can Banús",
+    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoibWFyZXNtZSIsImFtYml0cyI6WyJhZ2VuZGE6YW1iaXRzL2FydHMtdmlzdWFscyJdLCJjYXRlZ29yaWVzIjpbXX0_&page=0"
+   }
+  ]
+ },
+ "fetched": "2026-11-25T11:02:33+01:00"
+}

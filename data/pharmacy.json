@@ -1,0 +1,36 @@
+{
+ "data": {
+  "directory": [
+   {
+    "address": "carrer Murillo, 8",
+    "id": "bonamusa-oliva",
+    "lat": 41.5143325,
+    "lon": 2.3596871,
+    "name": "Farmàcia Bonamusa Oliva",
+    "phone": "930 382 028",
+    "town": "Vilassar de Dalt"
+   },
+   {
+    "address": "carrer Mestre Viladrosa, 16",
+    "id": "braso",
+    "lat": 41.5176443,
+    "lon": 2.358882,
+    "name": "Farmàcia Brasó",
+    "phone": "937 530 803",
+    "town": "Vilassar de Dalt"
+   },
+   {
+    "address": "carrer Mestre Salamero, 3",
+    "id": "palacios-palomino",
+    "lat": 41.5124074,
+    "lon": 2.36034,
+    "name": "Farmàcia Palacios Palomino",
+    "phone": "937 538 735",
+    "town": "Vilassar de Dalt"
+   }
+  ],
+  "rosters": {},
+  "source": "https://www.farmaguia.net/"
+ },
+ "fetched": "2026-11-25T11:02:33+01:00"
+}

@@ -1,0 +1,104 @@
+{
+ "data": {
+  "stations": [
+   {
+    "address": "Calle Pio Xii, S.N.",
+    "hours": "L-D: 06:00-22:00",
+    "lat": "41.511278",
+    "lon": "2.361389",
+    "name": "REPSOL",
+    "prices": {
+     "diesel": 1.829,
+     "g95": 1.639
+    },
+    "town": "Vilassar de Dalt"
+   },
+   {
+    "address": "Pol.Ind.\"els.Garrofers\", 38",
+    "hours": "L-D: 24H",
+    "lat": "41.512361",
+    "lon": "2.384556",
+    "name": "BENZINERA  \" 38 \"",
+    "prices": {
+     "diesel": 1.569,
+     "g95": 1.309
+    },
+    "town": "Vilassar de Mar"
+   },
+   {
+    "address": "Carretera Nacional Ii Km. 639,5",
+    "hours": "L-D: 06:00-22:00",
+    "lat": "41.495722",
+    "lon": "2.379111",
+    "name": "BP PLANAMAR",
+    "prices": {
+     "diesel": 1.819,
+     "g95": 1.635
+    },
+    "town": "Vilassar de Mar"
+   },
+   {
+    "address": "Carretera Vilasar de Mar Km. 3,343",
+    "hours": "L-D: 05:30-23:30",
+    "lat": "41.524944",
+    "lon": "2.367111",
+    "name": "SHELL",
+    "prices": {
+     "diesel": 1.799,
+     "g95": 1.599
+    },
+    "town": "Cabrils"
+   },
+   {
+    "address": "Avenida Carles Tolra, 2",
+    "hours": "L: 24H",
+    "lat": "41.521583",
+    "lon": "2.371722",
+    "name": "SORLIGO",
+    "prices": {
+     "diesel": 1.595,
+     "g95": 1.345
+    },
+    "town": "Cabrils"
+   },
+   {
+    "address": "Avinguda de la Pedra Blanca, 12",
+    "hours": "L-D: 24H",
+    "lat": "41.502056",
+    "lon": "2.361167",
+    "name": "SORLIGO",
+    "prices": {
+     "diesel": 1.595,
+     "g95": 1.345
+    },
+    "town": "Premià de Dalt"
+   },
+   {
+    "address": "Carrer Torrent Malet, 17",
+    "hours": "L-D: 24H",
+    "lat": "41.488417",
+    "lon": "2.345639",
+    "name": "ESCLATOIL",
+    "prices": {
+     "diesel": 1.549,
+     "g95": 1.299
+    },
+    "town": "Premià de Mar"
+   },
+   {
+    "address": "Carretera B-502 Km. 4,34",
+    "hours": "L-D: 05:00-23:00",
+    "lat": "41.538944",
+    "lon": "2.409750",
+    "name": "PREMIRA",
+    "prices": {
+     "diesel": 1.819,
+     "g95": 1.615
+    },
+    "town": "Argentona"
+   }
+  ],
+  "updated": "25/11/2026 11:05:47"
+ },
+ "fetched": "2026-11-25T11:02:33+01:00"
+}
