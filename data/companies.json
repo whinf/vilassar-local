@@ -2,14 +2,18 @@
  "data": {
   "events": [],
   "known": {
+   "B 451372": "NERPER SOLUTIONS SL",
+   "B 465579": "UNNOM 21 SL",
    "B 563917": "BUILDING DAVIDYLUIS S.L.",
    "B 645548": "BIOLEAD4U S.L.",
    "B 645555": "ASSESSORIA ANNA PARET S.L.",
    "B 646823": "MANUDASA INVERSIONS S.L.",
-   "B 647069": "PUBLICIDADYREGALOS2026 S.L."
+   "B 647069": "PUBLICIDADYREGALOS2026 S.L.",
+   "B 647770": "WIZEEMIND S.L.",
+   "B 647838": "ESPANTALEON26 S.L."
   },
-  "last": "2026-01-04",
+  "last": "2026-02-13",
   "since": "2025-11-26"
  },
- "fetched": "2026-11-25T11:02:33+01:00"
+ "fetched": "2026-11-25T11:07:36+01:00"
 }
