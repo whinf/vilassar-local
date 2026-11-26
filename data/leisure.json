@@ -771,8 +771,8 @@
    "group": "nature",
    "hours": "",
    "km": "",
-   "lat": 41.5287414,
-   "lon": 2.3480474,
+   "lat": 41.5293199,
+   "lon": 2.3466099,
    "name": "Cova d'en Pau",
    "osm": "node/13824972694",
    "phone": "",
@@ -793,7 +793,7 @@
    "phone": "",
    "ref": "",
    "type": "cave_entrance",
-   "web": ""
+   "web": "https://patrimonicultural.diba.cat/element/cova-den-pau"
   },
   {
    "address": "",
@@ -1201,5 +1201,5 @@
    "web": ""
   }
  ],
- "fetched": "2026-11-25T11:02:33+01:00"
+ "fetched": "2026-11-26T16:41:54+01:00"
 }

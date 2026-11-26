@@ -1,28 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-11-25",
-   "group": "A1",
-   "kind": "Funcionari interí",
-   "km": 5.3,
-   "org": "Ajuntament d'Argentona",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places d'Assessor Jurídic per l'àrea de Serveis Territorials",
-   "url": "https://cido.diba.cat/oposicions/22358226"
-  },
-  {
-   "end": "2026-11-25",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 7.1,
-   "org": "Consorci Sanitari del Maresme",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Logopeda",
-   "url": "https://cido.diba.cat/oposicions/22476718"
-  },
-  {
    "end": "2026-11-26",
    "group": "A1",
    "kind": "Funcionari interí",
@@ -309,6 +287,17 @@
    "url": "https://cido.diba.cat/oposicions/22539489"
   },
   {
+   "end": "2027-01-08",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 7.1,
+   "org": "Consorci Sanitari del Maresme",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Metge especialista en Psiquiatria - Coordinació del Centre de Salut Mental i Addiccions d'Adults (CSMiA)",
+   "url": "https://cido.diba.cat/oposicions/22561884"
+  },
+  {
    "end": "2027-12-31",
    "group": "",
    "kind": "Laboral temporal",
@@ -331,5 +320,5 @@
    "url": "https://cido.diba.cat/oposicions/17811664"
   }
  ],
- "fetched": "2026-11-25T21:37:40+01:00"
+ "fetched": "2026-11-26T16:41:54+01:00"
 }

@@ -349,6 +349,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202628706"
   },
   {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-11-26",
+   "hours": "Jornada completa",
+   "salary": [
+    2192,
+    2192
+   ],
+   "title": "Mossos/es de magatzem amb discapacitat (ref. 33140)",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633140"
+  },
+  {
    "company": "Gi Group Spain",
    "contract": "Contracte laboral temporal (1 mesos)",
    "date": "2026-11-25",
@@ -449,19 +462,6 @@
    "title": "Confeccionista jornada parcial - 32429",
    "town": "MATARÓ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632429"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral temporal (2 mesos)",
-   "date": "2026-11-18",
-   "hours": "Jornada parcial (25 hores - jornada setmanal)",
-   "salary": [
-    1100,
-    1100
-   ],
-   "title": "Repartidor/a furgoneta carnet b (ref. 32452)",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632452"
   },
   {
    "company": "Promocions Urbanístiques de Mataró, SA",
@@ -969,5 +969,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202628658"
   }
  ],
- "fetched": "2026-11-25T21:37:40+01:00"
+ "fetched": "2026-11-26T16:41:54+01:00"
 }
