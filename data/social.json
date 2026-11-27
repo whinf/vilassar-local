@@ -39,7 +39,7 @@
     "published": "2026-09-25",
     "short": false,
     "title": "Ple ordinari de 24 de setembre de 2026",
-    "views": 196
+    "views": 197
    },
    {
     "channel": "ajuntament",
@@ -55,7 +55,7 @@
     "published": "2026-06-26",
     "short": false,
     "title": "Ple ordinari de 25 de juny de 2026",
-    "views": 187
+    "views": 188
    },
    {
     "channel": "ajuntament",
@@ -83,19 +83,19 @@
    },
    {
     "channel": "ajuntament",
+    "id": "kHyUKlsfRH8",
+    "published": "2026-11-27",
+    "short": false,
+    "title": "Ple ordinari de 26 de novembre de 2026",
+    "views": 115
+   },
+   {
+    "channel": "ajuntament",
     "id": "F4fUn8istL8",
     "published": "2026-05-19",
     "short": false,
     "title": "El nou aparcament de Can Bruguera",
     "views": 112
-   },
-   {
-    "channel": "ajuntament",
-    "id": "kHyUKlsfRH8",
-    "published": "2026-10-29",
-    "short": false,
-    "title": "Ple ordinari de 26 de novembre de 2026",
-    "views": 100
    },
    {
     "channel": "ajuntament",
@@ -123,5 +123,5 @@
    }
   ]
  },
- "fetched": "2026-11-27T03:22:39+01:00"
+ "fetched": "2026-11-27T16:30:12+01:00"
 }

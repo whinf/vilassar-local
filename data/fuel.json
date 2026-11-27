@@ -8,8 +8,8 @@
     "lon": "2.361389",
     "name": "REPSOL",
     "prices": {
-     "diesel": 1.795,
-     "g95": 1.625
+     "diesel": 1.805,
+     "g95": 1.635
     },
     "town": "Vilassar de Dalt"
    },
@@ -20,8 +20,8 @@
     "lon": "2.384556",
     "name": "BENZINERA  \" 38 \"",
     "prices": {
-     "diesel": 1.569,
-     "g95": 1.309
+     "diesel": 1.539,
+     "g95": 1.279
     },
     "town": "Vilassar de Mar"
    },
@@ -44,7 +44,7 @@
     "lon": "2.367111",
     "name": "SHELL",
     "prices": {
-     "diesel": 1.799,
+     "diesel": 1.769,
      "g95": 1.599
     },
     "town": "Cabrils"
@@ -98,7 +98,7 @@
     "town": "Argentona"
    }
   ],
-  "updated": "27/11/2026 3:28:48"
+  "updated": "27/11/2026 16:37:10"
  },
- "fetched": "2026-11-27T03:22:39+01:00"
+ "fetched": "2026-11-27T16:30:12+01:00"
 }

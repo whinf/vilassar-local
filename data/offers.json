@@ -284,19 +284,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202629343"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-20",
-   "hours": "Jornada completa",
-   "salary": [
-    1453,
-    1453
-   ],
-   "title": "Netejador/a (ref: 32589)",
-   "town": "CABRERA DE MAR",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632589"
-  },
-  {
    "company": "Empresa sector de la construcció",
    "contract": "Contracte laboral indefinit",
    "date": "2026-10-26",
@@ -347,6 +334,32 @@
    "title": "Aux. de taller caravanes polivalent (ref. 28706)",
    "town": "CABRERA DE MAR",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202628706"
+  },
+  {
+   "company": "GRUP D'AUTOMOCIÓ I SERVEIS PRUNA, S.L.",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-11-27",
+   "hours": "Jornada completa",
+   "salary": [
+    2000,
+    2100
+   ],
+   "title": "Asesor/a comercial",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329831"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-11-27",
+   "hours": "Jornada completa",
+   "salary": [
+    1500,
+    1500
+   ],
+   "title": "Tècnic/a helpdesk it - adm de sistemes - 33347",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633347"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -454,7 +467,7 @@
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-19",
-   "hours": "Jornada parcial matí (24 hores - jornada mensual)",
+   "hours": "Jornada parcial matí (24 hores - jornada setmanal)",
    "salary": [
     686,
     686
@@ -969,5 +982,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202628658"
   }
  ],
- "fetched": "2026-11-27T03:22:39+01:00"
+ "fetched": "2026-11-27T16:30:12+01:00"
 }
