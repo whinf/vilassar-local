@@ -1,9 +1,36 @@
 {
  "data": {
-  "events": [],
+  "events": [
+   {
+    "activity": "El diseño, desarrollo, fabricacion de piezas y componentes metalicos y plasticos mediante procesos de estampacion,…",
+    "capital": 3000.0,
+    "date": "2026-08-28",
+    "id": "2026-08-28-396046-new",
+    "kind": "new",
+    "name": "FORNITURAS INNOVACIONES TECNICAS S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-166-08"
+   },
+   {
+    "date": "2026-08-19",
+    "id": "2026-08-19-383799-moved_in",
+    "kind": "moved_in",
+    "name": "FARINA I SUCRE PRATS BRASO SL",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-159-08"
+   },
+   {
+    "activity": "Comercio al por mayor de productos de perfumeria y cosmetica",
+    "capital": 80000.0,
+    "date": "2026-08-04",
+    "id": "2026-08-04-362124-new",
+    "kind": "new",
+    "name": "HALAL BEAUTY COMPANIES S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-148-08"
+   }
+  ],
   "known": {
    "B 153865": "EIGHT BROKERS GROUP CORREDURIA DE SEGUROS SL",
    "B 316410": "MUSIC CERIMONIAL NESSUN DORMA SL",
+   "B 322335": "FARINA I SUCRE PRATS BRASO SL",
    "B 451372": "NERPER SOLUTIONS SL",
    "B 465579": "UNNOM 21 SL",
    "B 512168": "NEXES MES QUE PILATES S.L.",
@@ -31,10 +58,13 @@
    "B 657275": "NORLAN AI TECHNOLOGIES S.L.",
    "B 657668": "LAKASAMBA S.L.",
    "B 658549": "QELVIA SOLUTIONS S.L.",
-   "B 660478": "BOSCH & SANTANA S.L."
+   "B 660478": "BOSCH & SANTANA S.L.",
+   "B 661525": "HALAL BEAUTY COMPANIES S.L.",
+   "B 662582": "FORNITURAS INNOVACIONES TECNICAS S.L.",
+   "B 76268": "PAMASO SL"
   },
-  "last": "2026-07-23",
+  "last": "2026-09-01",
   "since": "2025-11-26"
  },
- "fetched": "2026-11-27T16:30:12+01:00"
+ "fetched": "2026-11-28T00:40:57+01:00"
 }

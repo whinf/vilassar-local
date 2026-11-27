@@ -8,10 +8,22 @@
     "lon": "2.361389",
     "name": "REPSOL",
     "prices": {
-     "diesel": 1.805,
-     "g95": 1.635
+     "diesel": 1.795,
+     "g95": 1.615
     },
     "town": "Vilassar de Dalt"
+   },
+   {
+    "address": "Carretera Nacional Ii Km. 639,5",
+    "hours": "L-D: 06:00-22:00",
+    "lat": "41.495722",
+    "lon": "2.379111",
+    "name": "BP PLANAMAR",
+    "prices": {
+     "diesel": 1.775,
+     "g95": 1.605
+    },
+    "town": "Vilassar de Mar"
    },
    {
     "address": "Pol.Ind.\"els.Garrofers\", 38",
@@ -22,18 +34,6 @@
     "prices": {
      "diesel": 1.539,
      "g95": 1.279
-    },
-    "town": "Vilassar de Mar"
-   },
-   {
-    "address": "Carretera Nacional Ii Km. 639,5",
-    "hours": "L-D: 06:00-22:00",
-    "lat": "41.495722",
-    "lon": "2.379111",
-    "name": "BP PLANAMAR",
-    "prices": {
-     "diesel": 1.779,
-     "g95": 1.609
     },
     "town": "Vilassar de Mar"
    },
@@ -56,8 +56,8 @@
     "lon": "2.371722",
     "name": "SORLIGO",
     "prices": {
-     "diesel": 1.589,
-     "g95": 1.339
+     "diesel": 1.555,
+     "g95": 1.319
     },
     "town": "Cabrils"
    },
@@ -68,8 +68,8 @@
     "lon": "2.361167",
     "name": "SORLIGO",
     "prices": {
-     "diesel": 1.589,
-     "g95": 1.339
+     "diesel": 1.555,
+     "g95": 1.319
     },
     "town": "Premià de Dalt"
    },
@@ -93,12 +93,12 @@
     "name": "PREMIRA",
     "prices": {
      "diesel": 1.785,
-     "g95": 1.599
+     "g95": 1.569
     },
     "town": "Argentona"
    }
   ],
-  "updated": "27/11/2026 16:37:10"
+  "updated": "28/11/2026 0:44:25"
  },
- "fetched": "2026-11-27T16:30:12+01:00"
+ "fetched": "2026-11-28T00:40:57+01:00"
 }
