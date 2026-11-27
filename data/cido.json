@@ -1,17 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-11-26",
-   "group": "A1",
-   "kind": "Funcionari interí",
-   "km": 5.5,
-   "org": "Ajuntament del Masnou",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Arquitecte",
-   "url": "https://cido.diba.cat/oposicions/22484109"
-  },
-  {
    "end": "2026-11-27",
    "group": "A1",
    "kind": "Funcionari",
@@ -320,5 +309,5 @@
    "url": "https://cido.diba.cat/oposicions/17811664"
   }
  ],
- "fetched": "2026-11-26T16:41:54+01:00"
+ "fetched": "2026-11-27T03:22:39+01:00"
 }

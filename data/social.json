@@ -23,7 +23,7 @@
     "published": "2026-10-29",
     "short": false,
     "title": "Ple ordinari de 29 d'octubre de 2026",
-    "views": 231
+    "views": 236
    },
    {
     "channel": "ajuntament",
@@ -79,7 +79,7 @@
     "published": "2026-10-27",
     "short": false,
     "title": "Fira Bolet i Open House. Vilassar de Dalt 2026",
-    "views": 139
+    "views": 140
    },
    {
     "channel": "ajuntament",
@@ -91,11 +91,19 @@
    },
    {
     "channel": "ajuntament",
+    "id": "kHyUKlsfRH8",
+    "published": "2026-10-29",
+    "short": false,
+    "title": "Ple ordinari de 26 de novembre de 2026",
+    "views": 100
+   },
+   {
+    "channel": "ajuntament",
     "id": "sMR8ythvV5c",
     "published": "2026-06-01",
     "short": false,
     "title": "Els serveis de joventut, infància i educació de Vilassar de Dalt.",
-    "views": 96
+    "views": 97
    },
    {
     "channel": "ajuntament",
@@ -112,16 +120,8 @@
     "short": false,
     "title": "Obres carrer Sant Antoni, Rafart i La Galbanya",
     "views": 61
-   },
-   {
-    "channel": "ajuntament",
-    "id": "kHyUKlsfRH8",
-    "published": "2026-10-29",
-    "short": false,
-    "title": "Ple ordinari de 26 de novembre de 2026",
-    "views": 0
    }
   ]
  },
- "fetched": "2026-11-26T16:41:54+01:00"
+ "fetched": "2026-11-27T03:22:39+01:00"
 }
