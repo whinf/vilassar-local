@@ -2,6 +2,49 @@
  "data": {
   "events": [
    {
+    "activity": "La adquisicion, tenencia, administracion y gestion de titulos, acciones, participaciones sociales, o cualquier forma…",
+    "capital": 3000.0,
+    "date": "2026-10-29",
+    "id": "2026-10-29-483756-new",
+    "kind": "new",
+    "name": "ARDEN & NOBLE GROUP S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-209-08"
+   },
+   {
+    "activity": "Compraventa, promocion, rehabilitacion, explotacion y administracion inmobiliaria. la adquisicion, tenencia y…",
+    "capital": 443000.0,
+    "date": "2026-10-29",
+    "id": "2026-10-29-483627-new",
+    "kind": "new",
+    "name": "VILALT CAPITAL S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-209-08"
+   },
+   {
+    "capital": 50000.0,
+    "date": "2026-10-29",
+    "id": "2026-10-29-483620-capital",
+    "kind": "capital",
+    "name": "FORNITURAS INNOVACIONES TECNICAS S.L.",
+    "total": 53000.0,
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-209-08"
+   },
+   {
+    "date": "2026-10-14",
+    "id": "2026-10-14-454681-moved_in",
+    "kind": "moved_in",
+    "name": "EFEDOS DIGITAL HUB S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-198-08"
+   },
+   {
+    "activity": "La adquisicion, promocion, construccion, rehabilitacion, compraventa, tenencia, disfrute, administracion,…",
+    "capital": 3000.0,
+    "date": "2026-10-13",
+    "id": "2026-10-13-452059-new",
+    "kind": "new",
+    "name": "GALCERAN CAPITAL S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-197-08"
+   },
+   {
     "activity": "Comercio al por menor de articulos culturales y recreativos n",
     "capital": 3000.0,
     "date": "2026-10-07",
@@ -47,6 +90,7 @@
    "B 563917": "BUILDING DAVIDYLUIS S.L.",
    "B 565250": "CORE PROCESS S.L.",
    "B 573950": "BELLA Y BESTIA BDL S.L.",
+   "B 602049": "EFEDOS DIGITAL HUB S.L.",
    "B 618495": "BMB PADEL ACADEMY S.L.",
    "B 627611": "AER GLOBAL ASSET S.L.",
    "B 629114": "MISTON MANAGEMENT S.L.",
@@ -71,10 +115,13 @@
    "B 661525": "HALAL BEAUTY COMPANIES S.L.",
    "B 662582": "FORNITURAS INNOVACIONES TECNICAS S.L.",
    "B 664331": "EL RETROVISOR BARCELONA S.L.",
+   "B 664597": "GALCERAN CAPITAL S.L.",
+   "B 665457": "VILALT CAPITAL S.L.",
+   "B 665532": "ARDEN & NOBLE GROUP S.L.",
    "B 76268": "PAMASO SL"
   },
-  "last": "2026-10-11",
+  "last": "2026-11-20",
   "since": "2025-11-26"
  },
- "fetched": "2026-11-28T15:28:11+01:00"
+ "fetched": "2026-11-28T23:13:49+01:00"
 }
