@@ -2,6 +2,15 @@
  "data": {
   "events": [
    {
+    "activity": "Comercio al por menor de articulos culturales y recreativos n",
+    "capital": 3000.0,
+    "date": "2026-10-07",
+    "id": "2026-10-07-444645-new",
+    "kind": "new",
+    "name": "EL RETROVISOR BARCELONA S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-194-08"
+   },
+   {
     "activity": "El diseño, desarrollo, fabricacion de piezas y componentes metalicos y plasticos mediante procesos de estampacion,…",
     "capital": 3000.0,
     "date": "2026-08-28",
@@ -61,10 +70,11 @@
    "B 660478": "BOSCH & SANTANA S.L.",
    "B 661525": "HALAL BEAUTY COMPANIES S.L.",
    "B 662582": "FORNITURAS INNOVACIONES TECNICAS S.L.",
+   "B 664331": "EL RETROVISOR BARCELONA S.L.",
    "B 76268": "PAMASO SL"
   },
-  "last": "2026-09-01",
+  "last": "2026-10-11",
   "since": "2025-11-26"
  },
- "fetched": "2026-11-28T00:40:57+01:00"
+ "fetched": "2026-11-28T15:28:11+01:00"
 }

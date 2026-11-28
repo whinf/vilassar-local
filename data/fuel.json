@@ -14,18 +14,6 @@
     "town": "Vilassar de Dalt"
    },
    {
-    "address": "Carretera Nacional Ii Km. 639,5",
-    "hours": "L-D: 06:00-22:00",
-    "lat": "41.495722",
-    "lon": "2.379111",
-    "name": "BP PLANAMAR",
-    "prices": {
-     "diesel": 1.775,
-     "g95": 1.605
-    },
-    "town": "Vilassar de Mar"
-   },
-   {
     "address": "Pol.Ind.\"els.Garrofers\", 38",
     "hours": "L-D: 24H",
     "lat": "41.512361",
@@ -34,6 +22,18 @@
     "prices": {
      "diesel": 1.539,
      "g95": 1.279
+    },
+    "town": "Vilassar de Mar"
+   },
+   {
+    "address": "Carretera Nacional Ii Km. 639,5",
+    "hours": "L-D: 06:00-22:00",
+    "lat": "41.495722",
+    "lon": "2.379111",
+    "name": "BP PLANAMAR",
+    "prices": {
+     "diesel": 1.775,
+     "g95": 1.605
     },
     "town": "Vilassar de Mar"
    },
@@ -98,7 +98,7 @@
     "town": "Argentona"
    }
   ],
-  "updated": "28/11/2026 0:44:25"
+  "updated": "28/11/2026 15:29:16"
  },
- "fetched": "2026-11-28T00:40:57+01:00"
+ "fetched": "2026-11-28T15:28:11+01:00"
 }
