@@ -3,17 +3,6 @@
   "events": [
    {
     "category": "Teatre i dansa",
-    "end": "2026-11-28",
-    "free": false,
-    "place": "La Massa Teatre",
-    "source": "gencat",
-    "start": "2026-11-28",
-    "time": "18.30 h Durada aproximada: 50 minuts",
-    "title": "Mular (o la gran captura)",
-    "url": ""
-   },
-   {
-    "category": "Teatre i dansa",
     "end": "2026-12-12",
     "free": false,
     "place": "La Massa Teatre",
@@ -35,5 +24,5 @@
    }
   ]
  },
- "fetched": "2026-11-28T23:13:49+01:00"
+ "fetched": "2026-11-29T15:30:00+01:00"
 }

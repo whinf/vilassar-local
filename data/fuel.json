@@ -8,8 +8,8 @@
     "lon": "2.361389",
     "name": "REPSOL",
     "prices": {
-     "diesel": 1.795,
-     "g95": 1.615
+     "diesel": 1.779,
+     "g95": 1.605
     },
     "town": "Vilassar de Dalt"
    },
@@ -92,13 +92,13 @@
     "lon": "2.409750",
     "name": "PREMIRA",
     "prices": {
-     "diesel": 1.785,
-     "g95": 1.569
+     "diesel": 1.769,
+     "g95": 1.579
     },
     "town": "Argentona"
    }
   ],
-  "updated": "28/11/2026 23:14:08"
+  "updated": "29/11/2026 15:31:10"
  },
- "fetched": "2026-11-28T23:13:49+01:00"
+ "fetched": "2026-11-29T15:30:00+01:00"
 }
