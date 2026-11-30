@@ -323,6 +323,44 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202628828"
   },
   {
+   "company": "Portes i Automatismes del Maresme S.L.U.",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-11-30",
+   "hours": "Jornada completa",
+   "salary": [
+    2064
+   ],
+   "title": "Tècnics/es per a reparació i manteniment de portes automàtiques",
+   "town": "TEIÀ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329939"
+  },
+  {
+   "company": "Residencia i Centre de Dia Sant Marc",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-11-30",
+   "hours": "Jornada parcial (30 hores - jornada setmanal)",
+   "salary": [
+    800,
+    1200
+   ],
+   "title": "Educador/a social",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329865"
+  },
+  {
+   "company": "Associació Centre de Formació i Prevenció",
+   "contract": "Contracte laboral temporal (12 mesos)",
+   "date": "2026-11-30",
+   "hours": "Jornada parcial (19 hores - jornada setmanal)",
+   "salary": [
+    1400,
+    1500
+   ],
+   "title": "Psicòleg/psicòloga",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329882"
+  },
+  {
    "company": "GRUP D'AUTOMOCIÓ I SERVEIS PRUNA, S.L.",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-27",
@@ -941,20 +979,7 @@
    "title": "Comercial",
    "town": "MATARÓ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326003"
-  },
-  {
-   "company": "SANED",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-09-30",
-   "hours": "Jornada completa",
-   "salary": [
-    1708,
-    2200
-   ],
-   "title": "Cuiner/a zona maresme",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325871"
   }
  ],
- "fetched": "2026-11-29T15:30:00+01:00"
+ "fetched": "2026-11-30T18:21:40+01:00"
 }

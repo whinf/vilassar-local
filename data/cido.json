@@ -133,6 +133,17 @@
    "url": "https://cido.diba.cat/oposicions/21613925"
   },
   {
+   "end": "2026-12-15",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 12.0,
+   "org": "Ajuntament de Sant Andreu de Llavaneres",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Tècnic auxiliar de joventut i igualtat. Pla local d'ocupació 2026",
+   "url": "https://cido.diba.cat/oposicions/22580152"
+  },
+  {
    "end": "2026-12-16",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -331,5 +342,5 @@
    "url": "https://cido.diba.cat/oposicions/17811664"
   }
  ],
- "fetched": "2026-11-29T23:15:32+01:00"
+ "fetched": "2026-11-30T18:21:40+01:00"
 }
