@@ -1,50 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-11-30",
-   "group": "C1",
-   "kind": "Laboral",
-   "km": 2.9,
-   "org": "Ajuntament de Cabrera de Mar",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Tècnic auxiliar de biblioteca",
-   "url": "https://cido.diba.cat/oposicions/19067323"
-  },
-  {
-   "end": "2026-11-30",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 26.8,
-   "org": "Corporació de Salut del Maresme i la Selva",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Metge especialista en Hospitalització a domicili (Calella)",
-   "url": "https://cido.diba.cat/oposicions/22476025"
-  },
-  {
-   "end": "2026-11-30",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 26.8,
-   "org": "Corporació de Salut del Maresme i la Selva",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic en Cures Auxiliars d'Infermeria per Asil Sant Jaume",
-   "url": "https://cido.diba.cat/oposicions/22476075"
-  },
-  {
-   "end": "2026-11-30",
-   "group": "C2",
-   "kind": "Laboral temporal",
-   "km": 26.8,
-   "org": "Corporació de Salut del Maresme i la Selva",
-   "places": 0,
-   "pool": false,
-   "title": "Tècnic en Cures Auxiliars d'Infermeria",
-   "url": "https://cido.diba.cat/oposicions/22476058"
-  },
-  {
    "end": "2026-12-01",
    "group": "C2",
    "kind": "Interí o temporal",
@@ -342,5 +298,5 @@
    "url": "https://cido.diba.cat/oposicions/17811664"
   }
  ],
- "fetched": "2026-11-30T18:21:40+01:00"
+ "fetched": "2026-12-01T10:03:16+01:00"
 }
