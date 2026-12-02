@@ -1,39 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-01",
-   "group": "C2",
-   "kind": "Interí o temporal",
-   "km": 17.3,
-   "org": "Ajuntament d'Arenys de Mar",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places d'Oficial 2a Conductor",
-   "url": "https://cido.diba.cat/oposicions/22504705"
-  },
-  {
-   "end": "2026-12-01",
-   "group": "Agrupacions professionals",
-   "kind": "Interí o temporal",
-   "km": 17.3,
-   "org": "Ajuntament d'Arenys de Mar",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places de Conserge",
-   "url": "https://cido.diba.cat/oposicions/22504750"
-  },
-  {
-   "end": "2026-12-01",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 7.1,
-   "org": "Consorci Sanitari del Maresme",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Metge especialista en Medicina Familiar i Comunitària per al Centre de primària de Mataró Centre",
-   "url": "https://cido.diba.cat/oposicions/22506699"
-  },
-  {
    "end": "2026-12-04",
    "group": "C1",
    "kind": "Laboral temporal",
@@ -122,6 +89,17 @@
    "url": "https://cido.diba.cat/oposicions/22506674"
   },
   {
+   "end": "2026-12-16",
+   "group": "A",
+   "kind": "Laboral",
+   "km": 26.8,
+   "org": "Corporació de Salut del Maresme i la Selva",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Director de Sistemes d'Informació i TIC",
+   "url": "https://cido.diba.cat/oposicions/22594725"
+  },
+  {
    "end": "2026-12-17",
    "group": "C1",
    "kind": "Interí o temporal",
@@ -142,6 +120,39 @@
    "pool": false,
    "title": "1 plaça d'Enginyer",
    "url": "https://cido.diba.cat/oposicions/17031958"
+  },
+  {
+   "end": "2026-12-20",
+   "group": "A",
+   "kind": "Laboral",
+   "km": 6.3,
+   "org": "Fundació Ticsalut",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Responsable 1 Àrea Intel·ligència Artificial",
+   "url": "https://cido.diba.cat/oposicions/22588842"
+  },
+  {
+   "end": "2026-12-20",
+   "group": "A",
+   "kind": "Laboral",
+   "km": 6.3,
+   "org": "Fundació Ticsalut",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic sènior 1 coordinador de l'àrea de formació i administració de l'Oficina del Delegat de Protecció de Dades (Barcelona)",
+   "url": "https://cido.diba.cat/oposicions/22588798"
+  },
+  {
+   "end": "2026-12-20",
+   "group": "A",
+   "kind": "Laboral",
+   "km": 6.3,
+   "org": "Fundació Ticsalut",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic sènior 1 especialitzat en entitats de recerca per L'Oficina del Delegat de Protecció de Dades (ODPD)",
+   "url": "https://cido.diba.cat/oposicions/22588821"
   },
   {
    "end": "2026-12-22",
@@ -276,6 +287,17 @@
    "url": "https://cido.diba.cat/oposicions/22561884"
   },
   {
+   "end": "2027-01-31",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 26.8,
+   "org": "Corporació de Salut del Maresme i la Selva",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Metge especialista en Angiologia i Cirurgia Vascular per a l'Hospital Sant Jaume de Calella",
+   "url": "https://cido.diba.cat/oposicions/22589048"
+  },
+  {
    "end": "2027-12-31",
    "group": "",
    "kind": "Laboral temporal",
@@ -298,5 +320,5 @@
    "url": "https://cido.diba.cat/oposicions/17811664"
   }
  ],
- "fetched": "2026-12-01T10:03:16+01:00"
+ "fetched": "2026-12-02T10:21:55+01:00"
 }

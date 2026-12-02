@@ -471,7 +471,7 @@
    },
    "883583": {
     "budget": 122000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2026-12-31",
     "id": "883583",
     "level": "LOCAL",
@@ -924,7 +924,7 @@
    },
    "911185": {
     "budget": 140000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2027-03-01",
     "id": "911185",
     "level": "AUTONOMICA",
@@ -942,7 +942,7 @@
    },
    "912767": {
     "budget": 2423800,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2026-12-31",
     "id": "912767",
     "level": "AUTONOMICA",
@@ -1068,7 +1068,7 @@
    },
    "916806": {
     "budget": 1046100,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2027-10-15",
     "id": "916806",
     "level": "AUTONOMICA",
@@ -1086,7 +1086,7 @@
    },
    "917685": {
     "budget": 200000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2027-02-26",
     "id": "917685",
     "level": "AUTONOMICA",
@@ -1104,7 +1104,7 @@
    },
    "920887": {
     "budget": 700000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2026-12-17",
     "id": "920887",
     "level": "AUTONOMICA",
@@ -1142,7 +1142,7 @@
    },
    "922053": {
     "budget": 11500,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "",
     "id": "922053",
     "level": "AUTONOMICA",
@@ -1161,7 +1161,7 @@
    },
    "922490": {
     "budget": 32000000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2026-12-31",
     "id": "922490",
     "level": "AUTONOMICA",
@@ -1197,7 +1197,7 @@
    },
    "928059": {
     "budget": 5000000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2027-10-07",
     "id": "928059",
     "level": "AUTONOMICA",
@@ -1251,7 +1251,7 @@
    },
    "933756": {
     "budget": 1590813.9,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2030-09-26",
     "id": "933756",
     "level": "AUTONOMICA",
@@ -1305,7 +1305,7 @@
    },
    "936950": {
     "budget": 3000000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2026-12-16",
     "id": "936950",
     "level": "AUTONOMICA",
@@ -1323,7 +1323,7 @@
    },
    "937289": {
     "budget": 37628660.23,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2027-03-02",
     "id": "937289",
     "level": "AUTONOMICA",
@@ -1609,24 +1609,6 @@
      "business"
     ]
    },
-   "938573": {
-    "budget": 12000,
-    "checked": "2026-11-27",
-    "end": "2026-12-01",
-    "id": "938573",
-    "level": "ESTADO",
-    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
-    "purpose": "Comercio, Turismo y Pymes",
-    "received": "2026-10-28",
-    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-    "start": "2026-10-28",
-    "term": "",
-    "title": "Resolución de 27 de octubre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la Participación Agrupada en la FA SPORT ACHAT HIVER Grenoble del 25 de enero de 2027 al 27 de enero de 2027",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
    "938586": {
     "budget": 35000,
     "checked": "2026-11-27",
@@ -1683,7 +1665,7 @@
    },
    "938809": {
     "budget": 450000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "",
     "id": "938809",
     "level": "AUTONOMICA",
@@ -1719,7 +1701,7 @@
    },
    "939196": {
     "budget": 1557500,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2026-12-15",
     "id": "939196",
     "level": "AUTONOMICA",
@@ -1737,7 +1719,7 @@
    },
    "939309": {
     "budget": 350000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "",
     "id": "939309",
     "level": "AUTONOMICA",
@@ -1755,7 +1737,7 @@
    },
    "939377": {
     "budget": 379390.9,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2026-12-31",
     "id": "939377",
     "level": "AUTONOMICA",
@@ -1791,7 +1773,7 @@
    },
    "940640": {
     "budget": 669016,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2026-12-17",
     "id": "940640",
     "level": "AUTONOMICA",
@@ -1810,7 +1792,7 @@
    },
    "940656": {
     "budget": 5000000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2026-12-16",
     "id": "940656",
     "level": "AUTONOMICA",
@@ -1828,7 +1810,7 @@
    },
    "940852": {
     "budget": 2080000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "",
     "id": "940852",
     "level": "AUTONOMICA",
@@ -1837,7 +1819,7 @@
     "received": "2026-11-09",
     "region": "CATALUÑA",
     "start": "2026-11-14",
-    "term": "20 Dies Naturals",
+    "term": "30 Dies Naturals",
     "title": "Concesión de subvenciones de actividades del àmbito de las politicas del Departamento de Igualtat i Feminisme 27-28 línia A",
     "title_ca": "Concessió de subvencions d'activitats a entitats de l'àmbit de les polítiques del Departament d'Igualtat i Feminisme 27-28 línia A.",
     "who": [
@@ -1846,7 +1828,7 @@
    },
    "940859": {
     "budget": 1240000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "",
     "id": "940859",
     "level": "AUTONOMICA",
@@ -1855,7 +1837,7 @@
     "received": "2026-11-09",
     "region": "CATALUÑA",
     "start": "2026-11-14",
-    "term": "20 Dies Naturals",
+    "term": "30 Dies Naturals",
     "title": "Concesión de subvenciones de actividades del àmbito de las politicas del Departamento de Igualtat i Feminisme 27-28 línia C",
     "title_ca": "Concessió de subvencions d'activitats a entitats de l'àmbit de les polítiques del Departament d'Igualtat i Feminisme 27-28 línia C",
     "who": [
@@ -1864,7 +1846,7 @@
    },
    "940869": {
     "budget": 9810000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "",
     "id": "940869",
     "level": "AUTONOMICA",
@@ -1873,7 +1855,7 @@
     "received": "2026-11-09",
     "region": "CATALUÑA",
     "start": "2026-11-14",
-    "term": "20 Dies Naturals",
+    "term": "30 Dies Naturals",
     "title": "Concesión de subvenciones de actividades del àmbito de las politicas del Departamento de Igualtat i Feminisme 27-28 línia B",
     "title_ca": "Concessió de subvencions d'activitats a entitats de l'àmbit de les polítiques del Departament d'Igualtat i Feminisme 27-28 línia B",
     "who": [
@@ -1882,7 +1864,7 @@
    },
    "940875": {
     "budget": 2137097.74,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "",
     "id": "940875",
     "level": "AUTONOMICA",
@@ -1891,7 +1873,7 @@
     "received": "2026-11-09",
     "region": "CATALUÑA",
     "start": "2026-11-14",
-    "term": "20 Dies Naturals",
+    "term": "30 Dies Naturals",
     "title": "Concesión de subvenciones de actividades del àmbito de las politicas del Departamento de Igualtat i Feminisme 27-28 línia D",
     "title_ca": "Concessió de subvencions d'activitats a entitats de l'àmbit de les polítiques del Departament d'Igualtat i Feminisme 27-28 línia D",
     "who": [
@@ -1900,7 +1882,7 @@
    },
    "940881": {
     "budget": 3600000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "",
     "id": "940881",
     "level": "AUTONOMICA",
@@ -1909,7 +1891,7 @@
     "received": "2026-11-09",
     "region": "CATALUÑA",
     "start": "2026-11-14",
-    "term": "20 Dies Naturals",
+    "term": "30 Dies Naturals",
     "title": "Concesión de subvenciones de actividades del àmbito de las politicas del Departamento de Igualtat i Feminisme 27-28 línia E",
     "title_ca": "Concessió de subvencions d'activitats a entitats de l'àmbit de les polítiques del Departament d'Igualtat i Feminisme 27-28 línia E",
     "who": [
@@ -1918,7 +1900,7 @@
    },
    "940893": {
     "budget": 3740000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2026-12-17",
     "id": "940893",
     "level": "AUTONOMICA",
@@ -1990,7 +1972,7 @@
    },
    "941551": {
     "budget": 1750000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "",
     "id": "941551",
     "level": "AUTONOMICA",
@@ -2008,7 +1990,7 @@
    },
    "941599": {
     "budget": 400000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2026-12-17",
     "id": "941599",
     "level": "AUTONOMICA",
@@ -2044,7 +2026,7 @@
    },
    "941902": {
     "budget": 2349930,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2027-01-28",
     "id": "941902",
     "level": "LOCAL",
@@ -2062,7 +2044,7 @@
    },
    "941903": {
     "budget": 900000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2026-12-21",
     "id": "941903",
     "level": "AUTONOMICA",
@@ -2080,7 +2062,7 @@
    },
    "941905": {
     "budget": 50000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2026-12-03",
     "id": "941905",
     "level": "AUTONOMICA",
@@ -2116,7 +2098,7 @@
    },
    "942053": {
     "budget": 600000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2026-12-15",
     "id": "942053",
     "level": "AUTONOMICA",
@@ -2135,7 +2117,7 @@
    },
    "942057": {
     "budget": 300000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2026-12-15",
     "id": "942057",
     "level": "AUTONOMICA",
@@ -2153,7 +2135,7 @@
    },
    "942058": {
     "budget": 2000000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2026-12-15",
     "id": "942058",
     "level": "AUTONOMICA",
@@ -2172,7 +2154,7 @@
    },
    "942060": {
     "budget": 7222222.22,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "",
     "id": "942060",
     "level": "AUTONOMICA",
@@ -2181,7 +2163,7 @@
     "received": "2026-11-13",
     "region": "CATALUÑA",
     "start": "2026-11-21",
-    "term": "20 Dies Hàbils",
+    "term": "22 Dies Hàbils",
     "title": "Convocatoria de subvenciones para actuaciones de innovación digital, tecnológica y social (Innova Global), (2027-28).",
     "title_ca": "Convocatòria de subvencions per actuacions de innovació digital, tecnològica i social (Innova Global), (2027-28).",
     "who": [
@@ -2226,7 +2208,7 @@
    },
    "942437": {
     "budget": 4375000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2027-10-28",
     "id": "942437",
     "level": "AUTONOMICA",
@@ -2244,7 +2226,7 @@
    },
    "942531": {
     "budget": 5600000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2027-03-31",
     "id": "942531",
     "level": "AUTONOMICA",
@@ -2280,7 +2262,7 @@
    },
    "942856": {
     "budget": 2520000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "",
     "id": "942856",
     "level": "AUTONOMICA",
@@ -2298,7 +2280,7 @@
    },
    "942860": {
     "budget": 1785000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "",
     "id": "942860",
     "level": "AUTONOMICA",
@@ -2316,7 +2298,7 @@
    },
    "942880": {
     "budget": 1000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "",
     "id": "942880",
     "level": "AUTONOMICA",
@@ -2334,7 +2316,7 @@
    },
    "943016": {
     "budget": 1750000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2026-12-17",
     "id": "943016",
     "level": "AUTONOMICA",
@@ -2353,7 +2335,7 @@
    },
    "943529": {
     "budget": 4000000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "",
     "id": "943529",
     "level": "AUTONOMICA",
@@ -2371,7 +2353,7 @@
    },
    "943723": {
     "budget": 23127236.93,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2026-12-18",
     "id": "943723",
     "level": "AUTONOMICA",
@@ -2379,7 +2361,7 @@
     "purpose": "Investigación, desarrollo e innovación",
     "received": "2026-11-20",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-11-26",
     "term": "",
     "title": "Ayudas Joan Oró para la contratación de personal investigador predoctoral en formación (FI) para el año 2027",
     "title_ca": "Ajuts Joan Oró per a la contractació de personal investigador predoctoral en formació (FI) per a l’any 2027",
@@ -2408,7 +2390,7 @@
    },
    "944127": {
     "budget": 5878800,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2027-01-26",
     "id": "944127",
     "level": "AUTONOMICA",
@@ -2416,7 +2398,7 @@
     "purpose": "Investigación, desarrollo e innovación",
     "received": "2026-11-23",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-01",
     "term": "",
     "title": "Convocatoria de doctorados industriales (DI) 2026",
     "title_ca": "Convocatòria de doctorats industrials (DI) 2026",
@@ -2427,7 +2409,7 @@
    },
    "944494": {
     "budget": 750000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "",
     "id": "944494",
     "level": "AUTONOMICA",
@@ -2435,7 +2417,7 @@
     "purpose": "Agricultura, Pesca y Alimentación",
     "received": "2026-11-24",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-01",
     "term": "05 Dies Hàbils",
     "title": "Ayudas a las comunidades de regantes para la gestión sostenible del agua en relación con las medidas ambientales aplicables en zonas de la red Natura 2000",
     "title_ca": "Ajuts a les comunitats de regants per a la gestió sostenible de l'aigua en relació amb les mesures ambientals aplicables en zones de la xarxa Natura 2000",
@@ -3060,29 +3042,82 @@
      "entities",
      "people"
     ]
+   },
+   "945741": {
+    "budget": 49740,
+    "checked": "2026-12-02",
+    "end": "",
+    "id": "945741",
+    "level": "ESTADO",
+    "organ": "DIRECCIÓN GENERAL DE EVALUACIÓN Y COOPERACIÓN TERRITORIAL",
+    "purpose": "Educación",
+    "received": "2026-12-01",
+    "region": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+    "start": "",
+    "term": "15 días naturales a partir del primer día hábil siguiente a la publicación en el BOE",
+    "title": "Resolución de la Secretaría de Estado de Educación de 13 de noviembre de 2026, por la que se convocan los Premios Nacionales eTwinning 2027 dirigidos a profesorado de enseñanzas oficiales no universitarias",
+    "title_ca": "",
+    "who": [
+     "people"
+    ]
+   },
+   "945863": {
+    "budget": 2600000,
+    "checked": "2026-12-02",
+    "end": "",
+    "id": "945863",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
+    "purpose": "Agricultura, Pesca y Alimentación",
+    "received": "2026-12-01",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "01 Mesos",
+    "title": "Ayudas para el sector agrícola en materia de sanidad vegetal 2027",
+    "title_ca": "Ajuts per al sector agrícola en matèria de sanitat vegetal 2027",
+    "who": [
+     "business"
+    ]
+   },
+   "945966": {
+    "budget": 700000,
+    "checked": "2026-12-02",
+    "end": "2027-12-09",
+    "id": "945966",
+    "level": "AUTONOMICA",
+    "organ": "INSTITUT CATALÀ DE LES EMPRESES CULTURALS (ICEC)",
+    "purpose": "Cultura",
+    "received": "2026-12-01",
+    "region": "CATALUÑA",
+    "start": "2026-12-09",
+    "term": "",
+    "title": "subvenciones para contribuir a la reducci?n del precio de las entradas adquiridas por los j?venes de 18 a 30 a?os para eventos culturales realizados en Catalunya que se hayan puesto a disposici?n del p?blico a trav?s de la plataforma Cultura Joven",
+    "title_ca": "subvencions per contribuir a la reducci? del preu de les entrades adquirides pels joves de 18 a 30 anys per a esdeveniments culturals realitzats a Catalunya que s'hagin posat a disposici? del p?blic a trav?s de la plataforma Cultura Jove",
+    "who": [
+     "business",
+     "entities"
+    ]
+   },
+   "945996": {
+    "budget": 480000,
+    "checked": "2026-12-02",
+    "end": "",
+    "id": "945996",
+    "level": "ESTADO",
+    "organ": "SECRETARÍA GENERAL DE FORMACIÓN PROFESIONAL",
+    "purpose": "Educación",
+    "received": "2026-12-01",
+    "region": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+    "start": "",
+    "term": "Diez días (10) hábiles desde el día siguiente al de su publicación en el Boletín Oficial del Estado",
+    "title": "RESOLUCIÓN DE CONCESIÓN DE SUBVENCIÓN A LA CORPORACIÓN DE RADIO Y TELEVISIÓN ESPAÑOLA, SA (RTVE) PARA LA PRODUCCIÓN Y DIFUSIÓN DEL PROGRAMA «YO SOY DE FORMACIÓN PROFESIONAL», al amparo de lo dispuesto en el Real Decreto 829/2026, de 14 de octubre",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
    }
   },
   "closed": [
-   "871847",
-   "871859",
-   "871860",
-   "871869",
-   "871874",
-   "871886",
-   "871891",
-   "871892",
-   "871924",
-   "871925",
-   "871929",
-   "871933",
-   "871978",
-   "872039",
-   "872102",
-   "872115",
-   "872116",
-   "872118",
-   "872155",
-   "872158",
    "872218",
    "872226",
    "872229",
@@ -4724,6 +4759,7 @@
    "938518",
    "938522",
    "938528",
+   "938573",
    "938576",
    "938580",
    "938582",
@@ -4911,8 +4947,36 @@
    "945662",
    "945665",
    "945666",
-   "945667"
+   "945667",
+   "945700",
+   "945711",
+   "945713",
+   "945748",
+   "945754",
+   "945755",
+   "945759",
+   "945770",
+   "945772",
+   "945781",
+   "945785",
+   "945787",
+   "945796",
+   "945798",
+   "945857",
+   "945884",
+   "945901",
+   "945905",
+   "945917",
+   "945918",
+   "945943",
+   "945951",
+   "945956",
+   "945961",
+   "945963",
+   "945993",
+   "946004",
+   "946007"
   ]
  },
- "fetched": "2026-12-01T10:03:16+01:00"
+ "fetched": "2026-12-02T10:21:55+01:00"
 }

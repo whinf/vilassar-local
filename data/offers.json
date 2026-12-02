@@ -73,26 +73,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326309"
   },
   {
-   "company": "FUNDACIÓ",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-02",
-   "hours": "Jornada intensiva",
-   "salary": [],
-   "title": "Ayudante de cocina(h/m)",
-   "town": "VILASSAR DE DALT",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326107"
-  },
-  {
-   "company": "FUNDACIÓ FERRER SOCIAL JUSTICE",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-02",
-   "hours": "Jornada intensiva",
-   "salary": [],
-   "title": "Mozo/a de almacén polivalente",
-   "town": "VILASSAR DE DALT",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326110"
-  },
-  {
    "company": "ECOMENJA SL",
    "contract": "Contracte laboral temporal (1 mesos)",
    "date": "2026-10-23",
@@ -170,6 +150,19 @@
   {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
+   "date": "2026-12-02",
+   "hours": "Jornada completa",
+   "salary": [
+    1452,
+    1452
+   ],
+   "title": "Dependent/a de carnisseria i xarcuteria",
+   "town": "PREMIÀ DE MAR",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633879"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
    "date": "2026-11-24",
    "hours": "Jornada completa",
    "salary": [
@@ -232,32 +225,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326249"
   },
   {
-   "company": "GENERALITAT DE CATALUNYA",
-   "contract": "Contracte laboral temporal (1 mesos)",
-   "date": "2026-10-02",
-   "hours": "Jornada completa",
-   "salary": [
-    1653,
-    1653
-   ],
-   "title": "Auxiliar administratiu/iva a centres educatius al maresme (substitució de curta durada)",
-   "town": "PREMIÀ DE MAR",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326118"
-  },
-  {
-   "company": "ONACARE GLOBAL S.L",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-02",
-   "hours": "Jornada completa",
-   "salary": [
-    1979,
-    2309
-   ],
-   "title": "Infermers/es a jornada completa estable a premià de mar",
-   "town": "PREMIÀ DE MAR",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326139"
-  },
-  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-10-20",
@@ -284,6 +251,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202629343"
   },
   {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-02",
+   "hours": "Jornada completa",
+   "salary": [
+    1625,
+    1625
+   ],
+   "title": "Auxiliar de botiga de pintura i magatzem (ref. 33733)",
+   "town": "CABRERA DE MAR",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633733"
+  },
+  {
    "company": "Empresa sector de la construcció",
    "contract": "Contracte laboral indefinit",
    "date": "2026-10-26",
@@ -308,19 +288,6 @@
    "title": "Vigilante de seguridad eventual noches (cabrera de mar)",
    "town": "CABRERA DE MAR",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327514"
-  },
-  {
-   "company": "OFICINA DE TREBALL DEL SOC",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-10-02",
-   "hours": "Jornada completa",
-   "salary": [
-    1714,
-    1714
-   ],
-   "title": "Administrtiu/iva comercial - 28828",
-   "town": "CABRERA DE MAR",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202628828"
   },
   {
    "company": "Portes i Automatismes del Maresme S.L.U.",
@@ -502,19 +469,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632429"
   },
   {
-   "company": "Promocions Urbanístiques de Mataró, SA",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-11-17",
-   "hours": "Jornada completa",
-   "salary": [
-    2242,
-    2242
-   ],
-   "title": "Tècnic/a especialista en manteniment de l’àrea de manteniment i serveis",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329057"
-  },
-  {
    "company": "FUNDACIÓ FERRER SOCIAL JUSTICE",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-13",
@@ -539,19 +493,6 @@
    "title": "Tallerista \"dibuix i pintura\" casal cívic (mataró)",
    "town": "MATARÓ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328813"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral temporal (1 mesos)",
-   "date": "2026-11-12",
-   "hours": "Jornada completa",
-   "salary": [
-    1260,
-    1471
-   ],
-   "title": "Mosso/a magatzem campanya nadal (ref. 32144)",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632144"
   },
   {
    "company": "EULEN.SA",
@@ -747,19 +688,6 @@
    "title": "Teleoperadors/es comercials (ref. 31543)",
    "town": "MATARÓ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631543"
-  },
-  {
-   "company": "Fundació Centre de Formació i Prevenció",
-   "contract": "Contracte laboral temporal (10 mesos)",
-   "date": "2026-11-04",
-   "hours": "Jornada completa",
-   "salary": [
-    2700,
-    2900
-   ],
-   "title": "Terapeuta ocupacional per servei de rehabilitacio comunitaria",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328255"
   },
   {
    "company": "Grup Qualia Associats",
@@ -971,5 +899,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326190"
   }
  ],
- "fetched": "2026-12-01T10:03:16+01:00"
+ "fetched": "2026-12-02T10:21:55+01:00"
 }

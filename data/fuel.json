@@ -8,7 +8,7 @@
     "lon": "2.361389",
     "name": "REPSOL",
     "prices": {
-     "diesel": 1.789,
+     "diesel": 1.769,
      "g95": 1.599
     },
     "town": "Vilassar de Dalt"
@@ -32,7 +32,7 @@
     "lon": "2.379111",
     "name": "BP PLANAMAR",
     "prices": {
-     "diesel": 1.759,
+     "diesel": 1.769,
      "g95": 1.599
     },
     "town": "Vilassar de Mar"
@@ -69,7 +69,7 @@
     "name": "SORLIGO",
     "prices": {
      "diesel": 1.529,
-     "g95": 1.188
+     "g95": 1.299
     },
     "town": "Premià de Dalt"
    },
@@ -80,7 +80,7 @@
     "lon": "2.345639",
     "name": "ESCLATOIL",
     "prices": {
-     "diesel": 1.479,
+     "diesel": 1.519,
      "g95": 1.249
     },
     "town": "Premià de Mar"
@@ -92,13 +92,13 @@
     "lon": "2.409750",
     "name": "PREMIRA",
     "prices": {
-     "diesel": 1.769,
+     "diesel": 1.749,
      "g95": 1.589
     },
     "town": "Argentona"
    }
   ],
-  "updated": "01/12/2026 10:03:50"
+  "updated": "02/12/2026 10:24:10"
  },
- "fetched": "2026-12-01T10:03:16+01:00"
+ "fetched": "2026-12-02T10:21:55+01:00"
 }
