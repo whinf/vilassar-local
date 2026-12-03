@@ -23,7 +23,7 @@
     "published": "2026-10-29",
     "short": false,
     "title": "Ple ordinari de 29 d'octubre de 2026",
-    "views": 236
+    "views": 238
    },
    {
     "channel": "ajuntament",
@@ -39,7 +39,7 @@
     "published": "2026-09-25",
     "short": false,
     "title": "Ple ordinari de 24 de setembre de 2026",
-    "views": 200
+    "views": 201
    },
    {
     "channel": "ajuntament",
@@ -47,7 +47,7 @@
     "published": "2026-09-24",
     "short": false,
     "title": "Dia sense cotxes. Vilassar de Dalt 2026",
-    "views": 191
+    "views": 193
    },
    {
     "channel": "ajuntament",
@@ -75,19 +75,19 @@
    },
    {
     "channel": "ajuntament",
+    "id": "kHyUKlsfRH8",
+    "published": "2026-11-27",
+    "short": false,
+    "title": "Ple ordinari de 26 de novembre de 2026",
+    "views": 143
+   },
+   {
+    "channel": "ajuntament",
     "id": "uAzENCvb0Sc",
     "published": "2026-10-27",
     "short": false,
     "title": "Fira Bolet i Open House. Vilassar de Dalt 2026",
     "views": 141
-   },
-   {
-    "channel": "ajuntament",
-    "id": "kHyUKlsfRH8",
-    "published": "2026-11-27",
-    "short": false,
-    "title": "Ple ordinari de 26 de novembre de 2026",
-    "views": 138
    },
    {
     "channel": "ajuntament",
@@ -107,21 +107,21 @@
    },
    {
     "channel": "ajuntament",
-    "id": "_TB2IlnzfQc",
-    "published": "2026-01-14",
-    "short": false,
-    "title": "Reis 2026 a Vilassar de Dalt",
-    "views": 87
-   },
-   {
-    "channel": "ajuntament",
     "id": "ApZWLUqMWc0",
     "published": "2026-02-11",
     "short": false,
     "title": "Obres carrer Sant Antoni, Rafart i La Galbanya",
     "views": 61
+   },
+   {
+    "channel": "ajuntament",
+    "id": "bpc6P8U1mZg",
+    "published": "2026-12-03",
+    "short": false,
+    "title": "Ple extraordinari de 3 de desembre de 2026",
+    "views": 0
    }
   ]
  },
- "fetched": "2026-12-02T10:21:55+01:00"
+ "fetched": "2026-12-03T14:47:58+01:00"
 }

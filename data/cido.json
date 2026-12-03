@@ -276,6 +276,17 @@
    "url": "https://cido.diba.cat/oposicions/22572224"
   },
   {
+   "end": "2027-01-05",
+   "group": "A2",
+   "kind": "Laboral",
+   "km": 35.1,
+   "org": "Ajuntament de Santa Susanna",
+   "places": 2,
+   "pool": false,
+   "title": "2 places d'Educador social",
+   "url": "https://cido.diba.cat/oposicions/20650942"
+  },
+  {
    "end": "2027-01-08",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -320,5 +331,5 @@
    "url": "https://cido.diba.cat/oposicions/17811664"
   }
  ],
- "fetched": "2026-12-02T10:21:55+01:00"
+ "fetched": "2026-12-03T14:47:58+01:00"
 }

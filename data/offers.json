@@ -251,6 +251,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202629343"
   },
   {
+   "company": "PONREC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-02",
+   "hours": "Jornada parcial (10 hores - jornada setmanal)",
+   "salary": [
+    400,
+    500
+   ],
+   "title": "Monitor/monitora de transort escolar. inici cabrera de mar a mataró",
+   "town": "CABRERA DE MAR",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330103"
+  },
+  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-02",
@@ -365,19 +378,6 @@
    "title": "Mossos/es de magatzem amb discapacitat (ref. 33140)",
    "town": "MATARÓ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633140"
-  },
-  {
-   "company": "Gi Group Spain",
-   "contract": "Contracte laboral temporal (1 mesos)",
-   "date": "2026-11-25",
-   "hours": "Jornada parcial (7 hores - jornada diaria)",
-   "salary": [
-    1068,
-    1068
-   ],
-   "title": "Encuestador/a de autobuses mataró 3 dias puntuales.",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329563"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -899,5 +899,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326190"
   }
  ],
- "fetched": "2026-12-02T10:21:55+01:00"
+ "fetched": "2026-12-03T14:47:58+01:00"
 }
