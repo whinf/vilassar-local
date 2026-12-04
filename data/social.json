@@ -3,14 +3,6 @@
   "videos": [
    {
     "channel": "ajuntament",
-    "id": "AaaiZOts4Dk",
-    "published": "2026-01-30",
-    "short": false,
-    "title": "Ple ordinari de 29 de gener de 2026",
-    "views": 280
-   },
-   {
-    "channel": "ajuntament",
     "id": "6ZNj8OBXTz8",
     "published": "2026-05-28",
     "short": false,
@@ -23,7 +15,7 @@
     "published": "2026-10-29",
     "short": false,
     "title": "Ple ordinari de 29 d'octubre de 2026",
-    "views": 238
+    "views": 241
    },
    {
     "channel": "ajuntament",
@@ -47,7 +39,7 @@
     "published": "2026-09-24",
     "short": false,
     "title": "Dia sense cotxes. Vilassar de Dalt 2026",
-    "views": 193
+    "views": 194
    },
    {
     "channel": "ajuntament",
@@ -79,7 +71,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple ordinari de 26 de novembre de 2026",
-    "views": 143
+    "views": 147
    },
    {
     "channel": "ajuntament",
@@ -107,6 +99,14 @@
    },
    {
     "channel": "ajuntament",
+    "id": "bpc6P8U1mZg",
+    "published": "2026-12-04",
+    "short": false,
+    "title": "Ple extraordinari de 3 de desembre de 2026",
+    "views": 92
+   },
+   {
+    "channel": "ajuntament",
     "id": "ApZWLUqMWc0",
     "published": "2026-02-11",
     "short": false,
@@ -115,7 +115,7 @@
    },
    {
     "channel": "ajuntament",
-    "id": "bpc6P8U1mZg",
+    "id": "9Ryn6fn7_OQ",
     "published": "2026-12-03",
     "short": false,
     "title": "Ple extraordinari de 3 de desembre de 2026",
@@ -123,5 +123,5 @@
    }
   ]
  },
- "fetched": "2026-12-03T14:47:58+01:00"
+ "fetched": "2026-12-04T09:46:22+01:00"
 }
