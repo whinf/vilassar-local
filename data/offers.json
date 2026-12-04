@@ -109,6 +109,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326651"
   },
   {
+   "company": "SINAMEDIC S.L.",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-04",
+   "hours": "Jornada completa",
+   "salary": [
+    2400,
+    2600
+   ],
+   "title": "Comercial",
+   "town": "PREMIÀ DE DALT",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330270"
+  },
+  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-10-28",
@@ -146,6 +159,19 @@
    "title": "Busquem educador/a socioeducatiu/va servei socioeducatiu – premià de dalt",
    "town": "PREMIÀ DE DALT",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326873"
+  },
+  {
+   "company": "Taller d'Art, Cultura i Creació",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-04",
+   "hours": "Jornada parcial tarda (24 hores - jornada setmanal)",
+   "salary": [
+    1300,
+    1350
+   ],
+   "title": "Educador/a social de medi obert 20h premià de mar",
+   "town": "PREMIÀ DE MAR",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330202"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -301,6 +327,18 @@
    "title": "Vigilante de seguridad eventual noches (cabrera de mar)",
    "town": "CABRERA DE MAR",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327514"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-04",
+   "hours": "Jornada completa",
+   "salary": [
+    2785
+   ],
+   "title": "Director/a de residència - centre de dia",
+   "town": "TEIÀ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634136"
   },
   {
    "company": "Portes i Automatismes del Maresme S.L.U.",
@@ -899,5 +937,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326190"
   }
  ],
- "fetched": "2026-12-04T09:46:22+01:00"
+ "fetched": "2026-12-04T20:52:50+01:00"
 }

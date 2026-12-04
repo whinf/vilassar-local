@@ -45,6 +45,72 @@
    "url": "https://cido.diba.cat/oposicions/22539503"
   },
   {
+   "end": "2026-12-11",
+   "group": "A1",
+   "kind": "Funcionari interí",
+   "km": 6.3,
+   "org": "Fundació Ticsalut",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic Sènior 1 d'Atenció Integrada - Atenció Residencial i Complexitat (Barcelona AIS Esquerre i Nord)",
+   "url": "https://cido.diba.cat/oposicions/22602439"
+  },
+  {
+   "end": "2026-12-11",
+   "group": "A1",
+   "kind": "Funcionari interí",
+   "km": 6.3,
+   "org": "Fundació Ticsalut",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic Sènior 1 d'Atenció Integrada-Coordinació Comunitària i Territorial (Barcelona Litoral Mar)",
+   "url": "https://cido.diba.cat/oposicions/22602365"
+  },
+  {
+   "end": "2026-12-11",
+   "group": "A1",
+   "kind": "Funcionari interí",
+   "km": 6.3,
+   "org": "Fundació Ticsalut",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic sènior 1 d'Atenció Integrada - Coordinació Sociosanitària Territorial (Terres de l'Ebre)",
+   "url": "https://cido.diba.cat/oposicions/22602393"
+  },
+  {
+   "end": "2026-12-11",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 6.3,
+   "org": "Fundació Ticsalut",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic sènior 1 d'Atenció Integrada - Fragilitat i Continuïtat Assistencial (Camp de Tarragona - Tarragona)",
+   "url": "https://cido.diba.cat/oposicions/22602242"
+  },
+  {
+   "end": "2026-12-11",
+   "group": "A1",
+   "kind": "Funcionari interí",
+   "km": 6.3,
+   "org": "Fundació Ticsalut",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic sènior 1 d'Atenció Integrada - Governança i Gestió del Canvi (Penedès)",
+   "url": "https://cido.diba.cat/oposicions/22602421"
+  },
+  {
+   "end": "2026-12-11",
+   "group": "A1",
+   "kind": "Funcionari interí",
+   "km": 6.3,
+   "org": "Fundació Ticsalut",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic sènior 1 d'Atenció Integrada - Suport al Desplegament i Seguiment (Barcelona AIS Dreta)",
+   "url": "https://cido.diba.cat/oposicions/22602208"
+  },
+  {
    "end": "2026-12-15",
    "group": "A2",
    "kind": "Laboral",
@@ -164,6 +230,17 @@
    "pool": true,
    "title": "1 plaça d'Arquitecte tècnic",
    "url": "https://cido.diba.cat/oposicions/20967028"
+  },
+  {
+   "end": "2026-12-24",
+   "group": "C1",
+   "kind": "Laboral",
+   "km": 20.0,
+   "org": "Ajuntament de Canet de Mar",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Tècnic auxiliar d'arxiu",
+   "url": "https://cido.diba.cat/oposicions/21613919"
   },
   {
    "end": "2026-12-28",
@@ -331,5 +408,5 @@
    "url": "https://cido.diba.cat/oposicions/17811664"
   }
  ],
- "fetched": "2026-12-04T09:46:22+01:00"
+ "fetched": "2026-12-04T20:52:50+01:00"
 }
