@@ -238,19 +238,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327462"
   },
   {
-   "company": "ASSESSORIA FISCAL COMPTABLE PREMIA",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-05",
-   "hours": "Jornada parcial (30 hores - jornada setmanal)",
-   "salary": [
-    915,
-    1200
-   ],
-   "title": "Auxiliar administratiu/iva",
-   "town": "PREMIÀ DE MAR",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326249"
-  },
-  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-10-20",
@@ -922,20 +909,7 @@
    "title": "Mecànic/a de cotxes - 29501",
    "town": "MATARÓ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202629501"
-  },
-  {
-   "company": "C&C Casanova, S.A.",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-05",
-   "hours": "Jornada completa",
-   "salary": [
-    1916,
-    2250
-   ],
-   "title": "Técnico/a de gestión de prácticas y convenios – cursos soc",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326190"
   }
  ],
- "fetched": "2026-12-04T20:52:50+01:00"
+ "fetched": "2026-12-05T15:39:46+01:00"
 }

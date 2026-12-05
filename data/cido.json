@@ -1,17 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-04",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 6.6,
-   "org": "Ajuntament de Mataró - Mataró Audiovisual",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Tècnic audiovisual",
-   "url": "https://cido.diba.cat/oposicions/22569264"
-  },
-  {
    "end": "2026-12-07",
    "group": "A2",
    "kind": "Funcionari",
@@ -408,5 +397,5 @@
    "url": "https://cido.diba.cat/oposicions/17811664"
   }
  ],
- "fetched": "2026-12-04T20:52:50+01:00"
+ "fetched": "2026-12-05T15:39:46+01:00"
 }
