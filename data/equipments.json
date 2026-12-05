@@ -251,16 +251,6 @@
    "sub": "Instal·lacions esportives"
   },
   {
-   "address": "Mestra Viladrosa",
-   "cat": "Justícia",
-   "cp": "08339",
-   "lat": "41.5174081",
-   "lon": "2.358864",
-   "name": "Oficina de Justícia de Vilassar de Dalt",
-   "phone": "937531607",
-   "sub": "Jutjats de pau"
-  },
-  {
    "address": "Carrer de la Mestra Viladrosa, 44",
    "cat": "Llengua. Comunicació",
    "cp": "08339",
@@ -431,5 +421,5 @@
    "sub": "Punt TIC"
   }
  ],
- "fetched": "2026-12-04T20:52:50+01:00"
+ "fetched": "2026-12-05T23:27:12+01:00"
 }

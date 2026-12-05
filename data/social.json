@@ -23,7 +23,7 @@
     "published": "2026-02-04",
     "short": false,
     "title": "Gent Gran. Ajuntament de Vilassar de Dalt.",
-    "views": 218
+    "views": 219
    },
    {
     "channel": "ajuntament",
@@ -39,7 +39,7 @@
     "published": "2026-09-24",
     "short": false,
     "title": "Dia sense cotxes. Vilassar de Dalt 2026",
-    "views": 194
+    "views": 197
    },
    {
     "channel": "ajuntament",
@@ -71,7 +71,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple ordinari de 26 de novembre de 2026",
-    "views": 146
+    "views": 147
    },
    {
     "channel": "ajuntament",
@@ -83,6 +83,14 @@
    },
    {
     "channel": "ajuntament",
+    "id": "bpc6P8U1mZg",
+    "published": "2026-12-04",
+    "short": false,
+    "title": "Ple extraordinari de 3 de desembre de 2026",
+    "views": 117
+   },
+   {
+    "channel": "ajuntament",
     "id": "F4fUn8istL8",
     "published": "2026-05-19",
     "short": false,
@@ -91,19 +99,11 @@
    },
    {
     "channel": "ajuntament",
-    "id": "bpc6P8U1mZg",
-    "published": "2026-12-04",
-    "short": false,
-    "title": "Ple extraordinari de 3 de desembre de 2026",
-    "views": 113
-   },
-   {
-    "channel": "ajuntament",
     "id": "sMR8ythvV5c",
     "published": "2026-06-01",
     "short": false,
     "title": "Els serveis de joventut, infància i educació de Vilassar de Dalt.",
-    "views": 98
+    "views": 99
    },
    {
     "channel": "ajuntament",
@@ -123,5 +123,5 @@
    }
   ]
  },
- "fetched": "2026-12-05T15:39:46+01:00"
+ "fetched": "2026-12-05T23:27:12+01:00"
 }
