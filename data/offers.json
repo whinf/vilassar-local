@@ -53,26 +53,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202629492"
   },
   {
-   "company": "SANED",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-06",
-   "hours": "Jornada parcial (6 hores - jornada diaria)",
-   "salary": [],
-   "title": "Auxiliar de cuina zona maresme ( corretorns) (h/d)",
-   "town": "VILASSAR DE DALT",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326257"
-  },
-  {
-   "company": "SANED",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-06",
-   "hours": "Jornada parcial (6 hores - jornada diaria)",
-   "salary": [],
-   "title": "Auxiliar de cuina zona barcelona ( corretorns) (h/d)",
-   "town": "VILASSAR DE DALT",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326309"
-  },
-  {
    "company": "ECOMENJA SL",
    "contract": "Contracte laboral temporal (1 mesos)",
    "date": "2026-10-23",
@@ -249,19 +229,6 @@
    "title": "Tècnic/a d'ascensors (ref.30610)",
    "town": "ARGENTONA",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630610"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-06",
-   "hours": "Jornada completa",
-   "salary": [
-    1870,
-    1870
-   ],
-   "title": "Auxiliar de gestió d'epi i magatzem (ref. 29343)",
-   "town": "ARGENTONA",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202629343"
   },
   {
    "company": "PONREC",
@@ -911,5 +878,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202629501"
   }
  ],
- "fetched": "2026-12-05T15:39:46+01:00"
+ "fetched": "2026-12-06T15:39:07+01:00"
 }
