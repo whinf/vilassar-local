@@ -14,19 +14,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329458"
   },
   {
-   "company": "",
-   "contract": "Contracte laboral temporal (8 mesos)",
-   "date": "2026-11-10",
-   "hours": "Jornada parcial (30 hores - jornada setmanal)",
-   "salary": [
-    1166,
-    1200
-   ],
-   "title": "Auxiliar tecnico/a educativo/a -correturnos 30 hr- (vilassar de dalt)",
-   "town": "VILASSAR DE DALT",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328633"
-  },
-  {
    "company": "CALAF GRUP",
    "contract": "Contracte laboral indefinit",
    "date": "2026-10-19",
@@ -38,19 +25,6 @@
    "title": "Gruista - vilassar de dalt (constructora",
    "town": "VILASSAR DE DALT",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327150"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-07",
-   "hours": "Jornada completa",
-   "salary": [
-    2648,
-    2648
-   ],
-   "title": "Electricista de manteniment",
-   "town": "VILASSAR DE DALT",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202629492"
   },
   {
    "company": "ECOMENJA SL",
@@ -231,6 +205,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630610"
   },
   {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-07",
+   "hours": "Jornada completa",
+   "salary": [
+    1221,
+    1221
+   ],
+   "title": "Auxiliar de producció (ref. 34170)",
+   "town": "CABRERA DE MAR",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634170"
+  },
+  {
    "company": "PONREC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-02",
@@ -305,6 +292,19 @@
    "title": "Tècnics/es per a reparació i manteniment de portes automàtiques",
    "town": "TEIÀ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329939"
+  },
+  {
+   "company": "Residencia i Centre de Dia Sant Marc",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-07",
+   "hours": "Jornada completa",
+   "salary": [
+    1300,
+    1600
+   ],
+   "title": "Auxiliar torn de nit (h/d)",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330291"
   },
   {
    "company": "Residencia i Centre de Dia Sant Marc",
@@ -878,5 +878,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202629501"
   }
  ],
- "fetched": "2026-12-06T15:39:07+01:00"
+ "fetched": "2026-12-07T18:28:22+01:00"
 }
