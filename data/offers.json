@@ -853,30 +853,7 @@
    "title": "Mediador/a",
    "town": "MATARÓ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326710"
-  },
-  {
-   "company": "INNOVA IT, SL",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-08",
-   "hours": "Jornada completa",
-   "salary": [],
-   "title": "Programador/a plc",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326474"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-08",
-   "hours": "Jornada completa",
-   "salary": [
-    1800,
-    1800
-   ],
-   "title": "Mecànic/a de cotxes - 29501",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202629501"
   }
  ],
- "fetched": "2026-12-07T18:28:22+01:00"
+ "fetched": "2026-12-08T07:32:47+01:00"
 }

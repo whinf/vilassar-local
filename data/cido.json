@@ -1,28 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-07",
-   "group": "A2",
-   "kind": "Funcionari",
-   "km": 12.0,
-   "org": "Ajuntament de Sant Andreu de Llavaneres",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Tècnic de Transparència i Participació Ciutadana",
-   "url": "https://cido.diba.cat/oposicions/22250125"
-  },
-  {
-   "end": "2026-12-07",
-   "group": "A",
-   "kind": "Alta direcció",
-   "km": 7.2,
-   "org": "Consell Comarcal del Maresme",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Director de l'Àrea d'Acció Climàtica i Territori",
-   "url": "https://cido.diba.cat/oposicions/22570385"
-  },
-  {
    "end": "2026-12-08",
    "group": "A1",
    "kind": "Laboral",
@@ -397,5 +375,5 @@
    "url": "https://cido.diba.cat/oposicions/17811664"
   }
  ],
- "fetched": "2026-12-07T18:28:22+01:00"
+ "fetched": "2026-12-08T07:32:47+01:00"
 }
