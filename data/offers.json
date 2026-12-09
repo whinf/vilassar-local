@@ -2,6 +2,19 @@
  "data": [
   {
    "company": "",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-09",
+   "hours": "Jornada parcial (4 hores - jornada mensual)",
+   "salary": [
+    200,
+    200
+   ],
+   "title": "Psiquiatre/a – residència de persones amb discapacitat intel·lectual (maresme)",
+   "town": "VILASSAR DE DALT",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330372"
+  },
+  {
+   "company": "",
    "contract": "Contracte laboral temporal (1 mesos)",
    "date": "2026-11-24",
    "hours": "Jornada parcial (38 hores - jornada setmanal)",
@@ -48,19 +61,6 @@
    "title": "Monitors/monitores reforç educatiu",
    "town": "CABRILS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326653"
-  },
-  {
-   "company": "Nascor Formación SLU",
-   "contract": "Contracte laboral temporal (1 mesos)",
-   "date": "2026-10-09",
-   "hours": "Jornada parcial tarda (4 hores - jornada diaria)",
-   "salary": [
-    1000,
-    1100
-   ],
-   "title": "Integrador/a social",
-   "town": "CABRILS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326651"
   },
   {
    "company": "SINAMEDIC S.L.",
@@ -855,5 +855,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326710"
   }
  ],
- "fetched": "2026-12-08T23:36:36+01:00"
+ "fetched": "2026-12-09T20:21:01+01:00"
 }

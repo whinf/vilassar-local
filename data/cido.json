@@ -1,17 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-08",
-   "group": "A1",
-   "kind": "Laboral",
-   "km": 26.8,
-   "org": "Corporació de Salut del Maresme i la Selva",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Director Assistencial",
-   "url": "https://cido.diba.cat/oposicions/22539503"
-  },
-  {
    "end": "2026-12-11",
    "group": "A1",
    "kind": "Funcionari interí",
@@ -342,6 +331,17 @@
    "url": "https://cido.diba.cat/oposicions/22561884"
   },
   {
+   "end": "2027-01-11",
+   "group": "A2",
+   "kind": "Laboral",
+   "km": 26.9,
+   "org": "Ajuntament de Calella",
+   "places": 2,
+   "pool": true,
+   "title": "2 places de Treballador social",
+   "url": "https://cido.diba.cat/oposicions/21039023"
+  },
+  {
    "end": "2027-01-31",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -375,5 +375,5 @@
    "url": "https://cido.diba.cat/oposicions/17811664"
   }
  ],
- "fetched": "2026-12-08T23:36:36+01:00"
+ "fetched": "2026-12-09T20:21:01+01:00"
 }
