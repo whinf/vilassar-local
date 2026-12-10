@@ -188,6 +188,83 @@
    "url": "https://cido.diba.cat/oposicions/20967028"
   },
   {
+   "end": "2026-12-23",
+   "group": "A2",
+   "kind": "Laboral temporal",
+   "km": 7.4,
+   "org": "Ajuntament de Mataró",
+   "places": 0,
+   "pool": true,
+   "title": "Llista d'espera del perfil de Tècnic en Anàlisi i Redefinició de Processos dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
+   "url": "https://cido.diba.cat/oposicions/22628261"
+  },
+  {
+   "end": "2026-12-23",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 7.4,
+   "org": "Ajuntament de Mataró",
+   "places": 0,
+   "pool": true,
+   "title": "Llista d'espera del perfil de Tècnic en Ciberseguretat dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
+   "url": "https://cido.diba.cat/oposicions/22628380"
+  },
+  {
+   "end": "2026-12-23",
+   "group": "A2",
+   "kind": "Laboral temporal",
+   "km": 7.4,
+   "org": "Ajuntament de Mataró",
+   "places": 0,
+   "pool": true,
+   "title": "Llista d'espera del perfil de Tècnic en Ciutat i Serveis Urbans Intel·ligents dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
+   "url": "https://cido.diba.cat/oposicions/22628334"
+  },
+  {
+   "end": "2026-12-23",
+   "group": "A2",
+   "kind": "Laboral temporal",
+   "km": 7.4,
+   "org": "Ajuntament de Mataró",
+   "places": 0,
+   "pool": true,
+   "title": "Llista d'espera del perfil de Tècnic en Experiència Ciutadana i Disseny de Serveis dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
+   "url": "https://cido.diba.cat/oposicions/22628308"
+  },
+  {
+   "end": "2026-12-23",
+   "group": "A2",
+   "kind": "Laboral temporal",
+   "km": 7.4,
+   "org": "Ajuntament de Mataró",
+   "places": 0,
+   "pool": true,
+   "title": "Llista d'espera del perfil de Tècnic en Gestió de Productes Digitals dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
+   "url": "https://cido.diba.cat/oposicions/22628359"
+  },
+  {
+   "end": "2026-12-23",
+   "group": "A2",
+   "kind": "Laboral temporal",
+   "km": 7.4,
+   "org": "Ajuntament de Mataró",
+   "places": 0,
+   "pool": true,
+   "title": "Llista d'espera del perfil de Tècnic en Governança de la Dada i Analítica dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
+   "url": "https://cido.diba.cat/oposicions/22628230"
+  },
+  {
+   "end": "2026-12-23",
+   "group": "A2",
+   "kind": "Laboral temporal",
+   "km": 7.4,
+   "org": "Ajuntament de Mataró",
+   "places": 0,
+   "pool": true,
+   "title": "Llista d'espera del perfil de Tècnic en Intel·ligència Artificial i Automatització dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
+   "url": "https://cido.diba.cat/oposicions/22628215"
+  },
+  {
    "end": "2026-12-24",
    "group": "C1",
    "kind": "Laboral",
@@ -375,5 +452,5 @@
    "url": "https://cido.diba.cat/oposicions/17811664"
   }
  ],
- "fetched": "2026-12-09T20:21:01+01:00"
+ "fetched": "2026-12-10T09:33:12+01:00"
 }

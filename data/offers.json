@@ -294,6 +294,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329939"
   },
   {
+   "company": "Hihired Recruitment SL",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-10",
+   "hours": "Jornada completa",
+   "salary": [
+    2300,
+    2500
+   ],
+   "title": "Comercial y att clientes mataró (h/d)",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330395"
+  },
+  {
    "company": "Residencia i Centre de Dia Sant Marc",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-07",
@@ -630,19 +643,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631633"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-11-06",
-   "hours": "Jornada completa",
-   "salary": [
-    2063,
-    2063
-   ],
-   "title": "Tècnics/iques en calderes (ref. 31619)",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631619"
-  },
-  {
    "company": "JG AEDIFICATIO XXV SL",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-05",
@@ -855,5 +855,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326710"
   }
  ],
- "fetched": "2026-12-09T20:21:01+01:00"
+ "fetched": "2026-12-10T09:33:12+01:00"
 }
