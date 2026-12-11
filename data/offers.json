@@ -307,6 +307,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330395"
   },
   {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-10",
+   "hours": "Jornada completa",
+   "salary": [
+    1714,
+    2000
+   ],
+   "title": "Gestor/a administratiu/iva - comercial de lloguers - ref. 34408",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634408"
+  },
+  {
    "company": "Residencia i Centre de Dia Sant Marc",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-07",
@@ -855,5 +868,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326710"
   }
  ],
- "fetched": "2026-12-10T09:33:12+01:00"
+ "fetched": "2026-12-11T05:41:20+01:00"
 }
