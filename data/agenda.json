@@ -1,18 +1,6 @@
 {
  "data": {
-  "events": [
-   {
-    "category": "Teatre i dansa",
-    "end": "2026-12-12",
-    "free": false,
-    "place": "La Massa Teatre",
-    "source": "gencat",
-    "start": "2026-12-12",
-    "time": "18.30 h",
-    "title": "Tumbalafusta",
-    "url": ""
-   }
-  ],
+  "events": [],
   "permanent": [
    {
     "category": "Exposicions",
@@ -24,5 +12,5 @@
    }
   ]
  },
- "fetched": "2026-12-12T21:59:20+01:00"
+ "fetched": "2026-12-13T21:16:37+01:00"
 }

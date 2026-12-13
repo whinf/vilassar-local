@@ -66,16 +66,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327524"
   },
   {
-   "company": "Nascor Formación SLU",
-   "contract": "Contracte laboral temporal (8 mesos)",
-   "date": "2026-10-13",
-   "hours": "Jornada parcial tarda (1 hores - jornada setmanal)",
-   "salary": [],
-   "title": "Monitors/monitores reforç educatiu",
-   "town": "CABRILS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326653"
-  },
-  {
    "company": "SINAMEDIC S.L.",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-04",
@@ -862,37 +852,7 @@
    "title": "Ajudants/antes electricista industrial (ref 30.280)",
    "town": "MATARÓ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630280"
-  },
-  {
-   "company": "INNOVA IT, SL",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-13",
-   "hours": "Jornada completa",
-   "salary": [],
-   "title": "Tècnic/a d'automatització industrial",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326670"
-  },
-  {
-   "company": "COOPERATIVA DOBLE VIA SCCL",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-10-13",
-   "hours": "Jornada indiferent",
-   "salary": [],
-   "title": "Ajudants/antes de cuina per a escoles de mataró",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326687"
-  },
-  {
-   "company": "VINCLE, Associació per la recerca i l'acció social",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-13",
-   "hours": "Jornada intensiva",
-   "salary": [],
-   "title": "Mediador/a",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326710"
   }
  ],
- "fetched": "2026-12-12T21:59:20+01:00"
+ "fetched": "2026-12-13T21:16:37+01:00"
 }
