@@ -66,6 +66,18 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327524"
   },
   {
+   "company": "Nascor Formación SLU",
+   "contract": "Contracte laboral temporal (3 mesos)",
+   "date": "2026-12-14",
+   "hours": "Jornada parcial tarda (20 hores - jornada setmanal)",
+   "salary": [
+    970
+   ],
+   "title": "Integrador/a social",
+   "town": "CABRILS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330619"
+  },
+  {
    "company": "SINAMEDIC S.L.",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-04",
@@ -103,19 +115,6 @@
    "title": "Auxiliar administratiu/iva a centres educatius al maresme (substitució de curta durada)",
    "town": "PREMIÀ DE DALT",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327672"
-  },
-  {
-   "company": "DIVERSPORT SL",
-   "contract": "Contracte laboral temporal (1 mesos)",
-   "date": "2026-10-15",
-   "hours": "Jornada parcial tarda (1 hores - jornada setmanal)",
-   "salary": [
-    335,
-    340
-   ],
-   "title": "Busquem educador/a socioeducatiu/va servei socioeducatiu – premià de dalt",
-   "town": "PREMIÀ DE DALT",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326873"
   },
   {
    "company": "Taller d'Art, Cultura i Creació",
@@ -193,6 +192,18 @@
    "title": "Ajudants/antes de botiga joguines ( campaña nadal) - premia de mar",
    "town": "PREMIÀ DE MAR",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327462"
+  },
+  {
+   "company": "L' Arca Serveis Ambientals",
+   "contract": "Contracte laboral temporal (2 mesos)",
+   "date": "2026-12-14",
+   "hours": "Jornada completa",
+   "salary": [
+    1704
+   ],
+   "title": "Conductor/a amb carnet c + cap (maresme)",
+   "town": "ARGENTONA",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330651"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -295,6 +306,32 @@
    "title": "Tècnics/es per a reparació i manteniment de portes automàtiques",
    "town": "TEIÀ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329939"
+  },
+  {
+   "company": "Escola Pia Mataró",
+   "contract": "Contracte laboral temporal (10 mesos)",
+   "date": "2026-12-14",
+   "hours": "Jornada parcial (22 hores - jornada setmanal)",
+   "salary": [
+    1012,
+    1100
+   ],
+   "title": "Administratiu/iva de secretaria acadèmica",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330611"
+  },
+  {
+   "company": "ATYSA FACILITY SERVICES SLU",
+   "contract": "Contracte laboral temporal (6 mesos)",
+   "date": "2026-12-14",
+   "hours": "Jornada parcial matí (10 hores - jornada setmanal)",
+   "salary": [
+    338,
+    338
+   ],
+   "title": "Limpiador/a mataró",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330623"
   },
   {
    "company": "Associació Centre de Formació i Prevenció",
@@ -711,19 +748,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631543"
   },
   {
-   "company": "Grup Qualia Associats",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-02",
-   "hours": "Jornada intensiva",
-   "salary": [
-    1350,
-    1600
-   ],
-   "title": "Dependientes/as camareros/as",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328010"
-  },
-  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-02",
@@ -839,20 +863,7 @@
    "title": "Personal de cuina per una suplència a mataró",
    "town": "MATARÓ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327007"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-15",
-   "hours": "Jornada completa",
-   "salary": [
-    2100,
-    2100
-   ],
-   "title": "Ajudants/antes electricista industrial (ref 30.280)",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630280"
   }
  ],
- "fetched": "2026-12-13T21:16:37+01:00"
+ "fetched": "2026-12-15T00:15:00+01:00"
 }
