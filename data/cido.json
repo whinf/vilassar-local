@@ -419,6 +419,28 @@
    "url": "https://cido.diba.cat/oposicions/18614960"
   },
   {
+   "end": "2027-01-18",
+   "group": "C1",
+   "kind": "Funcionari",
+   "km": 6.1,
+   "org": "Ajuntament d'Alella",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça d'Administratiu",
+   "url": "https://cido.diba.cat/oposicions/16822631"
+  },
+  {
+   "end": "2027-01-18",
+   "group": "C2",
+   "kind": "Laboral",
+   "km": 6.1,
+   "org": "Ajuntament d'Alella",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça d'Oficial 1a manteniment general",
+   "url": "https://cido.diba.cat/oposicions/17671611"
+  },
+  {
    "end": "2027-01-31",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -452,5 +474,5 @@
    "url": "https://cido.diba.cat/oposicions/17811664"
   }
  ],
- "fetched": "2026-12-16T02:29:01+01:00"
+ "fetched": "2026-12-16T17:16:43+01:00"
 }

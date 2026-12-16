@@ -2,6 +2,15 @@
  "data": {
   "events": [
    {
+    "activity": "Objeto social lo constituyen 9329 alquiler local de fiestas. actividades recreativas y de entretenimiento n.c.o.p.…",
+    "capital": 21000.0,
+    "date": "2026-12-16",
+    "id": "2026-12-16-566151-new",
+    "kind": "new",
+    "name": "SHINZOKU KANKEI S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-239-08"
+   },
+   {
     "activity": "La adquisicion, tenencia, administracion y gestion de titulos, acciones, participaciones sociales, o cualquier forma…",
     "capital": 3000.0,
     "date": "2026-10-29",
@@ -109,10 +118,11 @@
    "B 664597": "GALCERAN CAPITAL S.L.",
    "B 665457": "VILALT CAPITAL S.L.",
    "B 665532": "ARDEN & NOBLE GROUP S.L.",
+   "B 668235": "SHINZOKU KANKEI S.L.",
    "B 76268": "PAMASO SL"
   },
-  "last": "2026-12-15",
+  "last": "2026-12-16",
   "since": "2025-11-26"
  },
- "fetched": "2026-12-16T02:29:01+01:00"
+ "fetched": "2026-12-16T17:16:43+01:00"
 }

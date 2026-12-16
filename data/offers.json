@@ -308,6 +308,44 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329939"
   },
   {
+   "company": "Residencia",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-16",
+   "hours": "Jornada parcial (30 hores - jornada setmanal)",
+   "salary": [
+    1000,
+    1200
+   ],
+   "title": "Trabajo de lavandería y limpieza",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330762"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (6 mesos)",
+   "date": "2026-12-16",
+   "hours": "Jornada completa",
+   "salary": [
+    1500
+   ],
+   "title": "Auxiliars de cuina (ref. 34882)",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634882"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (6 mesos)",
+   "date": "2026-12-16",
+   "hours": "Jornada completa",
+   "salary": [
+    1700,
+    1700
+   ],
+   "title": "Cuiner/a (ref: 34926)",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634926"
+  },
+  {
    "company": "MGS Seguros y Reaseguros, S.A",
    "contract": "Contracte mercantil (només ofertes)",
    "date": "2026-12-15",
@@ -852,5 +890,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327461"
   }
  ],
- "fetched": "2026-12-16T02:29:01+01:00"
+ "fetched": "2026-12-16T17:16:43+01:00"
 }
