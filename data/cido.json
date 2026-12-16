@@ -1,28 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-15",
-   "group": "A2",
-   "kind": "Laboral",
-   "km": 20.0,
-   "org": "Ajuntament de Canet de Mar",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Tècnic mitjà informàtica",
-   "url": "https://cido.diba.cat/oposicions/21613925"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 12.0,
-   "org": "Ajuntament de Sant Andreu de Llavaneres",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Tècnic auxiliar de joventut i igualtat. Pla local d'ocupació 2026",
-   "url": "https://cido.diba.cat/oposicions/22580152"
-  },
-  {
    "end": "2026-12-16",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -111,6 +89,39 @@
    "url": "https://cido.diba.cat/oposicions/22588821"
   },
   {
+   "end": "2026-12-21",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 5.3,
+   "org": "Ajuntament d'Argentona",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Integrador social. Treball als Barris 2026-2027",
+   "url": "https://cido.diba.cat/oposicions/22644079"
+  },
+  {
+   "end": "2026-12-21",
+   "group": "C2",
+   "kind": "Laboral temporal",
+   "km": 5.3,
+   "org": "Ajuntament d'Argentona",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Dinamitzador comunitari. Treball als Barris 2026-2027",
+   "url": "https://cido.diba.cat/oposicions/22644075"
+  },
+  {
+   "end": "2026-12-21",
+   "group": "A2",
+   "kind": "Laboral temporal",
+   "km": 5.3,
+   "org": "Ajuntament d'Argentona",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Mentor laboral. Treball als Barris 2026-2027",
+   "url": "https://cido.diba.cat/oposicions/22644062"
+  },
+  {
    "end": "2026-12-22",
    "group": "A2",
    "kind": "Funcionari",
@@ -129,7 +140,7 @@
    "org": "Ajuntament de Mataró",
    "places": 0,
    "pool": true,
-   "title": "Llista d'espera del perfil de Tècnic en Anàlisi i Redefinició de Processos dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
+   "title": "Borsa de treball de places del perfil de Tècnic en Anàlisi i Redefinició de Processos dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
    "url": "https://cido.diba.cat/oposicions/22628261"
   },
   {
@@ -140,7 +151,7 @@
    "org": "Ajuntament de Mataró",
    "places": 0,
    "pool": true,
-   "title": "Llista d'espera del perfil de Tècnic en Ciberseguretat dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
+   "title": "Borsa de treball de places del perfil de Tècnic en Ciberseguretat dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
    "url": "https://cido.diba.cat/oposicions/22628380"
   },
   {
@@ -151,7 +162,7 @@
    "org": "Ajuntament de Mataró",
    "places": 0,
    "pool": true,
-   "title": "Llista d'espera del perfil de Tècnic en Ciutat i Serveis Urbans Intel·ligents dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
+   "title": "Borsa de treball de places del perfil de Tècnic en Ciutat i Serveis Urbans Intel·ligents dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
    "url": "https://cido.diba.cat/oposicions/22628334"
   },
   {
@@ -162,7 +173,7 @@
    "org": "Ajuntament de Mataró",
    "places": 0,
    "pool": true,
-   "title": "Llista d'espera del perfil de Tècnic en Experiència Ciutadana i Disseny de Serveis dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
+   "title": "Borsa de treball de places del perfil de Tècnic en Experiència Ciutadana i Disseny de Serveis dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
    "url": "https://cido.diba.cat/oposicions/22628308"
   },
   {
@@ -173,7 +184,7 @@
    "org": "Ajuntament de Mataró",
    "places": 0,
    "pool": true,
-   "title": "Llista d'espera del perfil de Tècnic en Gestió de Productes Digitals dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
+   "title": "Borsa de treball de places del perfil de Tècnic en Gestió de Productes Digitals dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
    "url": "https://cido.diba.cat/oposicions/22628359"
   },
   {
@@ -184,7 +195,7 @@
    "org": "Ajuntament de Mataró",
    "places": 0,
    "pool": true,
-   "title": "Llista d'espera del perfil de Tècnic en Governança de la Dada i Analítica dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
+   "title": "Borsa de treball de places del perfil de Tècnic en Governança de la Dada i Analítica dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
    "url": "https://cido.diba.cat/oposicions/22628230"
   },
   {
@@ -195,7 +206,7 @@
    "org": "Ajuntament de Mataró",
    "places": 0,
    "pool": true,
-   "title": "Llista d'espera del perfil de Tècnic en Intel·ligència Artificial i Automatització dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
+   "title": "Borsa de treball de places del perfil de Tècnic en Intel·ligència Artificial i Automatització dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
    "url": "https://cido.diba.cat/oposicions/22628215"
   },
   {
@@ -320,6 +331,28 @@
    "url": "https://cido.diba.cat/oposicions/22572224"
   },
   {
+   "end": "2026-12-31",
+   "group": "A2",
+   "kind": "Laboral temporal",
+   "km": 26.8,
+   "org": "Corporació de Salut del Maresme i la Selva",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Terapeuta ocupacional d'Atenció Intermèdia a Lloret de Mar",
+   "url": "https://cido.diba.cat/oposicions/21742824"
+  },
+  {
+   "end": "2027-01-03",
+   "group": "A2",
+   "kind": "Funcionari",
+   "km": 2.9,
+   "org": "Ajuntament de Premià de Mar",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Tècnic mitjà d'Ensenyament de projectes educatius",
+   "url": "https://cido.diba.cat/oposicions/22612288"
+  },
+  {
    "end": "2027-01-05",
    "group": "A2",
    "kind": "Laboral",
@@ -342,6 +375,28 @@
    "url": "https://cido.diba.cat/oposicions/22561884"
   },
   {
+   "end": "2027-01-10",
+   "group": "A2",
+   "kind": "Laboral temporal",
+   "km": 7.1,
+   "org": "Consorci Sanitari del Maresme",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Infermer del bloc quirúrgic",
+   "url": "https://cido.diba.cat/oposicions/22645595"
+  },
+  {
+   "end": "2027-01-10",
+   "group": "A2",
+   "kind": "Laboral temporal",
+   "km": 7.1,
+   "org": "Consorci Sanitari del Maresme",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Infermer per a l'àrea de salut mental hospitalària",
+   "url": "https://cido.diba.cat/oposicions/22645527"
+  },
+  {
    "end": "2027-01-11",
    "group": "A2",
    "kind": "Laboral",
@@ -351,6 +406,17 @@
    "pool": true,
    "title": "2 places de Treballador social",
    "url": "https://cido.diba.cat/oposicions/21039023"
+  },
+  {
+   "end": "2027-01-14",
+   "group": "C1",
+   "kind": "Funcionari",
+   "km": 15.3,
+   "org": "Ajuntament de Caldes d'Estrac",
+   "places": 2,
+   "pool": true,
+   "title": "2 places d'Agent de la Policia Local",
+   "url": "https://cido.diba.cat/oposicions/18614960"
   },
   {
    "end": "2027-01-31",
@@ -386,5 +452,5 @@
    "url": "https://cido.diba.cat/oposicions/17811664"
   }
  ],
- "fetched": "2026-12-13T21:16:37+01:00"
+ "fetched": "2026-12-16T02:29:01+01:00"
 }

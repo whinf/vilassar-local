@@ -308,6 +308,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329939"
   },
   {
+   "company": "MGS Seguros y Reaseguros, S.A",
+   "contract": "Contracte mercantil (només ofertes)",
+   "date": "2026-12-15",
+   "hours": "Jornada intensiva",
+   "salary": [
+    1500,
+    2250
+   ],
+   "title": "Assessor/a comercial gestió de risc",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330732"
+  },
+  {
    "company": "Escola Pia Mataró",
    "contract": "Contracte laboral temporal (10 mesos)",
    "date": "2026-12-14",
@@ -837,33 +850,7 @@
    "title": "Ajudants/antes de botiga joguines ( campaña nadal) - mataro",
    "town": "MATARÓ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327461"
-  },
-  {
-   "company": "Empresa Tecnológica (Baix Maresme)",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-16",
-   "hours": "Jornada completa",
-   "salary": [
-    2150,
-    3500
-   ],
-   "title": "Comercial de ventas",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326964"
-  },
-  {
-   "company": "COOPERATIVA",
-   "contract": "Contracte laboral temporal (1 mesos)",
-   "date": "2026-10-16",
-   "hours": "Jornada parcial (1 hores - jornada diaria)",
-   "salary": [
-    1400,
-    1500
-   ],
-   "title": "Personal de cuina per una suplència a mataró",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327007"
   }
  ],
- "fetched": "2026-12-15T00:15:00+01:00"
+ "fetched": "2026-12-16T02:29:01+01:00"
 }
