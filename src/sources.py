@@ -886,7 +886,7 @@ def fetch_offers(now):
 
 
 # ---------- carburantes (Ministerio para la Transición Ecológica; reutilización libre citando la fuente) ----------
-FUEL_API = ("https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/"
+FUEL_API = ("https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/"
             "EstacionesTerrestres/FiltroMunicipio/{}")
 FUEL_HOME = 1168  # código del Ministerio para Vilassar de Dalt
 FUEL_TOWNS = {FUEL_HOME: "Vilassar de Dalt", 1169: "Vilassar de Mar", 892: "Cabrils",
