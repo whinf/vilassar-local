@@ -219,6 +219,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327462"
   },
   {
+   "company": "Empresa Sector Servicios Personales",
+   "contract": "Contracte laboral temporal (12 mesos)",
+   "date": "2026-12-17",
+   "hours": "Jornada parcial matí (30 hores - jornada setmanal)",
+   "salary": [
+    1140,
+    1140
+   ],
+   "title": "Paseador/a perros en protectora - argentona",
+   "town": "ARGENTONA",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330900"
+  },
+  {
    "company": "L' Arca Serveis Ambientals",
    "contract": "Contracte laboral temporal (2 mesos)",
    "date": "2026-12-14",
@@ -915,5 +928,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327461"
   }
  ],
- "fetched": "2026-12-17T12:52:29+01:00"
+ "fetched": "2026-12-17T20:55:03+01:00"
 }
