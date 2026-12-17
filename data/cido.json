@@ -1,39 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-16",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 7.1,
-   "org": "Consorci Sanitari del Maresme",
-   "places": 3,
-   "pool": false,
-   "title": "3 places de Metge especialista en Medicina Familiar i Comunitària per a l'Àmbit d'Atenció Primària",
-   "url": "https://cido.diba.cat/oposicions/22506653"
-  },
-  {
-   "end": "2026-12-16",
-   "group": "A1",
-   "kind": "Laboral",
-   "km": 7.1,
-   "org": "Consorci Sanitari del Maresme",
-   "places": 5,
-   "pool": false,
-   "title": "5 places de Metge especialista en Medicina Familiar i Comunitària per a l'Àmbit d'Atenció Primària",
-   "url": "https://cido.diba.cat/oposicions/22506674"
-  },
-  {
-   "end": "2026-12-16",
-   "group": "A",
-   "kind": "Laboral",
-   "km": 26.8,
-   "org": "Corporació de Salut del Maresme i la Selva",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Director de Sistemes d'Informació i TIC",
-   "url": "https://cido.diba.cat/oposicions/22594725"
-  },
-  {
    "end": "2026-12-17",
    "group": "C1",
    "kind": "Interí o temporal",
@@ -474,5 +441,5 @@
    "url": "https://cido.diba.cat/oposicions/17811664"
   }
  ],
- "fetched": "2026-12-16T17:16:43+01:00"
+ "fetched": "2026-12-17T02:00:15+01:00"
 }

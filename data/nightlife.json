@@ -54,7 +54,25 @@
    ],
    "type": "music_venue",
    "web": "https://www.facebook.com/265318103323395"
+  },
+  {
+   "address": "Carrer de Rafart, 2",
+   "cuisine": "",
+   "group": "night",
+   "hours": "",
+   "km": "",
+   "lat": 41.519234,
+   "lon": 2.361057,
+   "name": "La Masia de Can Rafart",
+   "osm": "",
+   "phone": "+34 937 533 606",
+   "ref": "",
+   "src": [
+    "meta"
+   ],
+   "type": "pub",
+   "web": "https://www.facebook.com/290216824474380"
   }
  ],
- "fetched": "2026-12-16T02:29:01+01:00"
+ "fetched": "2026-12-17T02:00:15+01:00"
 }
