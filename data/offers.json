@@ -3,6 +3,18 @@
   {
    "company": "",
    "contract": "Contracte laboral temporal (1 mesos)",
+   "date": "2026-12-17",
+   "hours": "Jornada completa",
+   "salary": [
+    1497
+   ],
+   "title": "Personal sociosanitari – nits- vilassar",
+   "town": "VILASSAR DE DALT",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330843"
+  },
+  {
+   "company": "",
+   "contract": "Contracte laboral temporal (1 mesos)",
    "date": "2026-12-11",
    "hours": "Jornada intensiva",
    "salary": [
@@ -51,6 +63,19 @@
    "title": "Gruista - vilassar de dalt (constructora",
    "town": "VILASSAR DE DALT",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327150"
+  },
+  {
+   "company": "Klousner",
+   "contract": "Contracte laboral temporal (5 mesos)",
+   "date": "2026-12-17",
+   "hours": "Jornada parcial matí (7 hores - jornada setmanal)",
+   "salary": [
+    300,
+    360
+   ],
+   "title": "Acompanyants/acompanyantes familiars – vilassar de mar",
+   "town": "VILASSAR DE MAR",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330895"
   },
   {
    "company": "ECOMENJA SL",
@@ -890,5 +915,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327461"
   }
  ],
- "fetched": "2026-12-17T02:00:15+01:00"
+ "fetched": "2026-12-17T12:52:29+01:00"
 }
