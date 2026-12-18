@@ -1,17 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-18",
-   "group": "A1",
-   "kind": "Funcionari",
-   "km": 5.5,
-   "org": "Ajuntament del Masnou",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Enginyer",
-   "url": "https://cido.diba.cat/oposicions/17031958"
-  },
-  {
    "end": "2026-12-20",
    "group": "A",
    "kind": "Laboral",
@@ -430,5 +419,5 @@
    "url": "https://cido.diba.cat/oposicions/17811664"
   }
  ],
- "fetched": "2026-12-18T17:54:16+01:00"
+ "fetched": "2026-12-19T00:01:33+01:00"
 }
