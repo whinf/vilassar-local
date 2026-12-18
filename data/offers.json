@@ -65,6 +65,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327150"
   },
   {
+   "company": "Empresa de recollida d'escombraries",
+   "contract": "Contracte laboral temporal (1 mesos)",
+   "date": "2026-12-18",
+   "hours": "Jornada completa",
+   "salary": [
+    1951,
+    1951
+   ],
+   "title": "Peó de rsu incorporació immediata!!!! (torn de nit)(h/d)",
+   "town": "VILASSAR DE MAR",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330940"
+  },
+  {
    "company": "Klousner",
    "contract": "Contracte laboral temporal (5 mesos)",
    "date": "2026-12-17",
@@ -344,6 +357,19 @@
    "title": "Tècnics/es per a reparació i manteniment de portes automàtiques",
    "town": "TEIÀ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329939"
+  },
+  {
+   "company": "Empresa Sector Educació",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-18",
+   "hours": "Jornada parcial tarda (8 hores - jornada setmanal)",
+   "salary": [
+    362,
+    362
+   ],
+   "title": "Professors/professores anglès",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330968"
   },
   {
    "company": "Residencia",
@@ -928,5 +954,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327461"
   }
  ],
- "fetched": "2026-12-17T20:55:03+01:00"
+ "fetched": "2026-12-18T12:34:06+01:00"
 }

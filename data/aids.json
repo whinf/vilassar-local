@@ -3,7 +3,7 @@
   "calls": {
    "874975": {
     "budget": 8990000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "874975",
     "level": "AUTONOMICA",
@@ -960,7 +960,7 @@
    },
    "915158": {
     "budget": 67500000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-09-30",
     "id": "915158",
     "level": "ESTADO",
@@ -978,7 +978,7 @@
    },
    "915162": {
     "budget": 3750000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-09-30",
     "id": "915162",
     "level": "ESTADO",
@@ -996,7 +996,7 @@
    },
    "915163": {
     "budget": 3750000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-09-30",
     "id": "915163",
     "level": "ESTADO",
@@ -1014,7 +1014,7 @@
    },
    "915198": {
     "budget": 197943224.4,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-09-30",
     "id": "915198",
     "level": "ESTADO",
@@ -1032,7 +1032,7 @@
    },
    "915199": {
     "budget": 10996845.8,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-09-30",
     "id": "915199",
     "level": "ESTADO",
@@ -1050,7 +1050,7 @@
    },
    "915204": {
     "budget": 10996845.8,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-09-30",
     "id": "915204",
     "level": "ESTADO",
@@ -1102,28 +1102,9 @@
      "people"
     ]
    },
-   "920887": {
-    "budget": 700000,
-    "checked": "2026-12-16",
-    "end": "2026-12-17",
-    "id": "920887",
-    "level": "AUTONOMICA",
-    "organ": "DEPARTAMENT D'EMPRESA I TREBALL  ",
-    "purpose": "Comercio, Turismo y Pymes",
-    "received": "2026-07-22",
-    "region": "CATALUÑA",
-    "start": "2026-11-23",
-    "term": "",
-    "title": "Subvenciones a las entidades organizadoras de actividades feriales para mejorar la competitivdtad del sector fierial catalán 2027 (convocatoria anticipada)",
-    "title_ca": "Subvencions a les entitats organitzadores d'activitats firals per millorar la competitivitat del sector firal català 2027 (convocatòria anticipada)",
-    "who": [
-     "business",
-     "entities"
-    ]
-   },
    "921964": {
     "budget": 60000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "921964",
     "level": "ESTADO",
@@ -1179,7 +1160,7 @@
    },
    "922783": {
     "budget": 350000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "922783",
     "level": "ESTADO",
@@ -1215,7 +1196,7 @@
    },
    "931088": {
     "budget": 50000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "931088",
     "level": "ESTADO",
@@ -1251,7 +1232,7 @@
    },
    "934800": {
     "budget": 1000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "934800",
     "level": "ESTADO",
@@ -1269,7 +1250,7 @@
    },
    "934857": {
     "budget": 200000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "934857",
     "level": "ESTADO",
@@ -1305,7 +1286,7 @@
    },
    "938077": {
     "budget": 57000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-12-31",
     "id": "938077",
     "level": "ESTADO",
@@ -1323,7 +1304,7 @@
    },
    "938086": {
     "budget": 1800000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-12-31",
     "id": "938086",
     "level": "ESTADO",
@@ -1341,7 +1322,7 @@
    },
    "938087": {
     "budget": 1200000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-12-31",
     "id": "938087",
     "level": "ESTADO",
@@ -1359,7 +1340,7 @@
    },
    "938389": {
     "budget": 80000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-10-04",
     "id": "938389",
     "level": "ESTADO",
@@ -1377,7 +1358,7 @@
    },
    "938391": {
     "budget": 32900,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-02-19",
     "id": "938391",
     "level": "ESTADO",
@@ -1395,7 +1376,7 @@
    },
    "938394": {
     "budget": 135000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-07-12",
     "id": "938394",
     "level": "ESTADO",
@@ -1413,7 +1394,7 @@
    },
    "938401": {
     "budget": 38700,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-07-09",
     "id": "938401",
     "level": "ESTADO",
@@ -1431,7 +1412,7 @@
    },
    "938404": {
     "budget": 36300,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-02-15",
     "id": "938404",
     "level": "ESTADO",
@@ -1449,7 +1430,7 @@
    },
    "938414": {
     "budget": 55000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-09-06",
     "id": "938414",
     "level": "ESTADO",
@@ -1467,7 +1448,7 @@
    },
    "938420": {
     "budget": 50000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-02-12",
     "id": "938420",
     "level": "ESTADO",
@@ -1485,7 +1466,7 @@
    },
    "938422": {
     "budget": 23800,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-04-20",
     "id": "938422",
     "level": "ESTADO",
@@ -1503,7 +1484,7 @@
    },
    "938482": {
     "budget": 60000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-15",
     "id": "938482",
     "level": "ESTADO",
@@ -1521,7 +1502,7 @@
    },
    "938504": {
     "budget": 100000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-15",
     "id": "938504",
     "level": "ESTADO",
@@ -1539,7 +1520,7 @@
    },
    "938566": {
     "budget": 50000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-15",
     "id": "938566",
     "level": "ESTADO",
@@ -1557,7 +1538,7 @@
    },
    "938586": {
     "budget": 35000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-03-19",
     "id": "938586",
     "level": "ESTADO",
@@ -1575,7 +1556,7 @@
    },
    "938587": {
     "budget": 40000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-06-30",
     "id": "938587",
     "level": "ESTADO",
@@ -1593,7 +1574,7 @@
    },
    "938592": {
     "budget": 42700,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-15",
     "id": "938592",
     "level": "ESTADO",
@@ -1627,46 +1608,9 @@
      "people"
     ]
    },
-   "940640": {
-    "budget": 669016,
-    "checked": "2026-12-16",
-    "end": "2026-12-17",
-    "id": "940640",
-    "level": "AUTONOMICA",
-    "organ": "AGÈNCIA DE RESIDUS DE CATALUNYA",
-    "purpose": "Otras actuaciones de carácter económico",
-    "received": "2026-11-09",
-    "region": "CATALUÑA",
-    "start": "2026-11-17",
-    "term": "",
-    "title": "Subvenciones destinadas a la limpieza, la retirada, el transporte y el tratamiento de los residuos deamianto a causa de episodios meteorológicos excepcionales ocatastróficos informados por el Servicio Meteorológico de Cataluña (Meteocat)",
-    "title_ca": "Subvencions destinades a la neteja, la retirada, el transport i el tractament dels residus d'amiant(fibrociment) a causa d'episodis meteorològics excepcionals o catastròfics informatspel Servei Meteorològic de Catalunya (Meteocat)",
-    "who": [
-     "business",
-     "entities"
-    ]
-   },
-   "940893": {
-    "budget": 3740000,
-    "checked": "2026-12-16",
-    "end": "2026-12-17",
-    "id": "940893",
-    "level": "AUTONOMICA",
-    "organ": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
-    "purpose": "Cultura",
-    "received": "2026-11-09",
-    "region": "CATALUÑA",
-    "start": "2026-11-17",
-    "term": "",
-    "title": "Convocatoria de subvenciones en especie para la adquisición de novedades editoriales en catalán o en occitano destinadas a las bibliotecas del Sistema de Lectura Pública de Cataluña",
-    "title_ca": "Convocatòria de subvencions en espècie per a l'adquisició de novetats editorials en català o en occità destinades a les biblioteques del Sistema de Lectura Pública de Catalunya",
-    "who": [
-     "entities"
-    ]
-   },
    "941145": {
     "budget": 14400000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-12-31",
     "id": "941145",
     "level": "ESTADO",
@@ -1684,7 +1628,7 @@
    },
    "941154": {
     "budget": 600000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-12-31",
     "id": "941154",
     "level": "ESTADO",
@@ -1702,7 +1646,7 @@
    },
    "941239": {
     "budget": 150000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-23",
     "id": "941239",
     "level": "ESTADO",
@@ -1718,27 +1662,9 @@
      "business"
     ]
    },
-   "941599": {
-    "budget": 400000,
-    "checked": "2026-12-16",
-    "end": "2026-12-17",
-    "id": "941599",
-    "level": "AUTONOMICA",
-    "organ": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
-    "purpose": "Cultura",
-    "received": "2026-11-12",
-    "region": "CATALUÑA",
-    "start": "2026-11-19",
-    "term": "",
-    "title": "Convocatoria de subvenciones para la adquisición de fondos bibliográficos o documentales destinados a bibliotecas del Sistema de Lectura Pública de Cataluña en ferias o mercados especializados",
-    "title_ca": "Convocatòria de subvencions per a l'adquisició de fons bibliogràfics o documentals destinats a biblioteques del Sistema de Lectura Pública de Catalunya en fires o mercats especialitzats",
-    "who": [
-     "entities"
-    ]
-   },
    "941791": {
     "budget": 30000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "941791",
     "level": "ESTADO",
@@ -1792,7 +1718,7 @@
    },
    "941955": {
     "budget": 1000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-04-16",
     "id": "941955",
     "level": "ESTADO",
@@ -1828,7 +1754,7 @@
    },
    "942269": {
     "budget": 19780000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "942269",
     "level": "ESTADO",
@@ -1882,7 +1808,7 @@
    },
    "942560": {
     "budget": 250000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "942560",
     "level": "ESTADO",
@@ -1896,25 +1822,6 @@
     "title_ca": "",
     "who": [
      "business"
-    ]
-   },
-   "943016": {
-    "budget": 1750000,
-    "checked": "2026-12-16",
-    "end": "2026-12-17",
-    "id": "943016",
-    "level": "AUTONOMICA",
-    "organ": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
-    "purpose": "Cultura",
-    "received": "2026-11-18",
-    "region": "CATALUÑA",
-    "start": "2026-11-26",
-    "term": "",
-    "title": "Convocatoria de subvenciones para la organización de acontecimientos de contenido cultural digital en Cataluña",
-    "title_ca": "Convocatòria de subvencions per a l'organització d'esdeveniments de contingut cultural digital a Catalunya",
-    "who": [
-     "business",
-     "people"
     ]
    },
    "943723": {
@@ -1938,7 +1845,7 @@
    },
    "943899": {
     "budget": 1000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "943899",
     "level": "ESTADO",
@@ -1975,7 +1882,7 @@
    },
    "944551": {
     "budget": 40000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-02-04",
     "id": "944551",
     "level": "ESTADO",
@@ -1993,7 +1900,7 @@
    },
    "944562": {
     "budget": 39000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-04",
     "id": "944562",
     "level": "ESTADO",
@@ -2011,7 +1918,7 @@
    },
    "944571": {
     "budget": 50000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-18",
     "id": "944571",
     "level": "ESTADO",
@@ -2029,7 +1936,7 @@
    },
    "944611": {
     "budget": 8256,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-22",
     "id": "944611",
     "level": "ESTADO",
@@ -2047,7 +1954,7 @@
    },
    "944613": {
     "budget": 18000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-15",
     "id": "944613",
     "level": "ESTADO",
@@ -2065,7 +1972,7 @@
    },
    "944624": {
     "budget": 45000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-15",
     "id": "944624",
     "level": "ESTADO",
@@ -2083,7 +1990,7 @@
    },
    "944626": {
     "budget": 70000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-08",
     "id": "944626",
     "level": "ESTADO",
@@ -2101,7 +2008,7 @@
    },
    "944631": {
     "budget": 30000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-04-23",
     "id": "944631",
     "level": "ESTADO",
@@ -2119,7 +2026,7 @@
    },
    "944636": {
     "budget": 21540,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-25",
     "id": "944636",
     "level": "ESTADO",
@@ -2137,7 +2044,7 @@
    },
    "944644": {
     "budget": 39400,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-29",
     "id": "944644",
     "level": "ESTADO",
@@ -2155,7 +2062,7 @@
    },
    "944669": {
     "budget": 20000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-31",
     "id": "944669",
     "level": "ESTADO",
@@ -2173,7 +2080,7 @@
    },
    "944671": {
     "budget": 30000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-03-18",
     "id": "944671",
     "level": "ESTADO",
@@ -2191,7 +2098,7 @@
    },
    "944673": {
     "budget": 20872,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "944673",
     "level": "ESTADO",
@@ -2209,7 +2116,7 @@
    },
    "944683": {
     "budget": 30000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-15",
     "id": "944683",
     "level": "ESTADO",
@@ -2227,7 +2134,7 @@
    },
    "944743": {
     "budget": 300000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-22",
     "id": "944743",
     "level": "ESTADO",
@@ -2245,7 +2152,7 @@
    },
    "944819": {
     "budget": 665000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "944819",
     "level": "ESTADO",
@@ -2263,7 +2170,7 @@
    },
    "944854": {
     "budget": 3000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-29",
     "id": "944854",
     "level": "ESTADO",
@@ -2333,25 +2240,6 @@
     "title_ca": "L'objecte de l'ajut Carnet Jove de Còmic és fomentar i promoure l'accés al món professional dels joves dibuixants i guionistes de vinyetes.",
     "who": [
      "people"
-    ]
-   },
-   "945036": {
-    "budget": 280000,
-    "checked": "2026-12-17",
-    "end": "",
-    "id": "945036",
-    "level": "AUTONOMICA",
-    "organ": "DEPARTAMENT D'EDUCACIÓ I FORMACIÓ PROFESSIONAL",
-    "purpose": "Educación",
-    "received": "2026-11-26",
-    "region": "CATALUÑA",
-    "start": "",
-    "term": "10 Dies Hàbils",
-    "title": "Subvencionar a centros privados concertados en el marco del Plan para la mejora de las oportunidades educativas,con un índice de complejidad igual o superior a 2 recogidos en la Classificació de complejidad 2021 del Consejo Superior de Evaluación",
-    "title_ca": "Subvencionar als centres privats concertats en el marc del Pla de millora d'oportunitats educatives, amb un índex de complexitat igual o superior a 2 recollits a la Classificació de complexitat 2021 del Consell Superior d'Avaluació del Sistema Educatiu.",
-    "who": [
-     "business",
-     "entities"
     ]
    },
    "945161": {
@@ -2649,7 +2537,7 @@
    },
    "946721": {
     "budget": 425000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-28",
     "id": "946721",
     "level": "AUTONOMICA",
@@ -2667,7 +2555,7 @@
    },
    "946952": {
     "budget": 60000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "946952",
     "level": "ESTADO",
@@ -2686,7 +2574,7 @@
    },
    "946956": {
     "budget": 344358,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "946956",
     "level": "ESTADO",
@@ -2704,7 +2592,7 @@
    },
    "947012": {
     "budget": 77446.69,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "947012",
     "level": "AUTONOMICA",
@@ -2712,7 +2600,7 @@
     "purpose": "Servicios Sociales y Promoción Social",
     "received": "2026-12-04",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-16",
     "term": "1 Mesos",
     "title": "Resolución por la que se abre la convocatoria para la concesión de subvenciones a entidades sin ánimo de lucro que lleven a cabo actuaciones cívicas, sociales, educativas, lúdicas, culturales y deportivas en el barrio de la Mina, en Sant Adrià de Besòs, p",
     "title_ca": "Resolució per la qual s'obre la convocatòria per a la concessió de subvencions a entitats sense ànim de lucre que duguin a terme actuacions cíviques, socials, educatives, lúdiques, culturals i esportives al barri de la Mina, a Sant Adrià de Besòs, per a l",
@@ -2740,7 +2628,7 @@
    },
    "947369": {
     "budget": 42000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "947369",
     "level": "ESTADO",
@@ -2795,7 +2683,7 @@
    },
    "947638": {
     "budget": 125000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "947638",
     "level": "AUTONOMICA",
@@ -2803,7 +2691,7 @@
     "purpose": "Agricultura, Pesca y Alimentación",
     "received": "2026-12-10",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-15",
     "term": "15 Dies Hàbils",
     "title": "Ayudas al fomento de las razas autóctonas para el año 2027",
     "title_ca": "Ajuts al foment de les races autòctones per a l'any 2027",
@@ -2813,7 +2701,7 @@
    },
    "947662": {
     "budget": 10137814.8,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-02-24",
     "id": "947662",
     "level": "AUTONOMICA",
@@ -2833,7 +2721,7 @@
    },
    "948002": {
     "budget": 3000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "948002",
     "level": "ESTADO",
@@ -3086,18 +2974,63 @@
     "who": [
      "people"
     ]
+   },
+   "949639": {
+    "budget": 125000,
+    "checked": "2026-12-18",
+    "end": "",
+    "id": "949639",
+    "level": "AUTONOMICA",
+    "organ": "INSTITUT PER AL DESENVOLUPAMENT I LA PROMOCIÓ DE L'ALT PIRINEU I ARAN (IDAPA)",
+    "purpose": "Otras actuaciones de carácter económico",
+    "received": "2026-12-17",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "20 Dies Naturals",
+    "title": "Elaboración y actualización del inventario municipal de caminos",
+    "title_ca": "Elaboració i actualització de l’inventari municipal de camins.",
+    "who": [
+     "entities"
+    ]
+   },
+   "949642": {
+    "budget": 600000,
+    "checked": "2026-12-18",
+    "end": "2027-02-18",
+    "id": "949642",
+    "level": "LOCAL",
+    "organ": "DIPUTACIÓN PROVINCIAL DE BARCELONA",
+    "purpose": "Otras Prestaciones económicas",
+    "received": "2026-12-17",
+    "region": "DIPUTACIÓN PROV. DE BARCELONA",
+    "start": "2027-01-15",
+    "term": "",
+    "title": "Concesión de subvenciones a favor de personas jurídicas privadas sin ánimo de lucro para conmemoraciones de acontecimientos, para conmemoraciones aprobadas por parte de la generalitat de cataluña para actividades excepcionales y/o singulares - 2027",
+    "title_ca": "Concessió de subvencions a favor de persones jurídiques privades sense ànim de lucre per commemoracions d'esdeveniments, per a commemoracions aprovades per part de la generalitat de catalunya i per activitats excepcionals i/o singulars - 2027",
+    "who": [
+     "entities"
+    ]
+   },
+   "949651": {
+    "budget": 700000,
+    "checked": "2026-12-18",
+    "end": "2027-02-12",
+    "id": "949651",
+    "level": "LOCAL",
+    "organ": "DIPUTACIÓN PROVINCIAL DE BARCELONA",
+    "purpose": "Servicios Sociales y Promoción Social",
+    "received": "2026-12-17",
+    "region": "DIPUTACIÓN PROV. DE BARCELONA",
+    "start": "2026-12-28",
+    "term": "",
+    "title": "Concesión de subvenciones en régimen de concurrencia competitiva del área de feminismos e igualdad a favor de entidades sin ánimo de lucro para el año 2027.",
+    "title_ca": "Concessió de subvencions en règim de concurrència competitiva de l’àrea de feminismes i igualtat a favor d’entitats sense finalitat de lucre per a l’any 2027",
+    "who": [
+     "entities"
+    ]
    }
   },
   "closed": [
-   "875810",
-   "875820",
-   "875825",
-   "875833",
-   "875839",
-   "875849",
-   "875964",
-   "875971",
-   "876033",
    "876213",
    "876258",
    "876282",
@@ -4259,6 +4192,7 @@
    "920776",
    "920778",
    "920886",
+   "920887",
    "920944",
    "921017",
    "921019",
@@ -4689,6 +4623,7 @@
    "940566",
    "940567",
    "940568",
+   "940640",
    "940645",
    "940650",
    "940653",
@@ -4698,6 +4633,7 @@
    "940869",
    "940875",
    "940881",
+   "940893",
    "940897",
    "941319",
    "941322",
@@ -4711,6 +4647,7 @@
    "941561",
    "941562",
    "941563",
+   "941599",
    "941797",
    "941905",
    "941997",
@@ -4761,6 +4698,7 @@
    "942880",
    "942893",
    "942999",
+   "943016",
    "943150",
    "943246",
    "943247",
@@ -4816,6 +4754,7 @@
    "944809",
    "944814",
    "944853",
+   "945036",
    "945086",
    "945255",
    "945390",
@@ -4951,5 +4890,5 @@
    "949621"
   ]
  },
- "fetched": "2026-12-17T21:05:23+01:00"
+ "fetched": "2026-12-18T12:34:06+01:00"
 }
