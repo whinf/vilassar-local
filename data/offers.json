@@ -258,19 +258,6 @@
   {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
-   "date": "2026-10-20",
-   "hours": "Jornada completa",
-   "salary": [
-    2217,
-    2217
-   ],
-   "title": "Tècnic/a d'ascensors (ref.30610)",
-   "town": "ARGENTONA",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630610"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
    "date": "2026-12-07",
    "hours": "Jornada completa",
    "salary": [
@@ -953,5 +940,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327461"
   }
  ],
- "fetched": "2026-12-19T23:29:16+01:00"
+ "fetched": "2026-12-20T12:04:24+01:00"
 }

@@ -151,6 +151,16 @@
    "sub": "Educació secundària obligatòria (ESO)"
   },
   {
+   "address": "Plaça de la Vila, 1",
+   "cat": "Emergències. Seguretat",
+   "cp": "08339",
+   "lat": "41.517043174",
+   "lon": "2.358373467",
+   "name": "Policia Local de Vilassar de Dalt",
+   "phone": "93 753 98 38",
+   "sub": "Policies Locals"
+  },
+  {
    "address": "C. Salvador Albert i Riera, 6, Vilassar de Dalt",
    "cat": "Esports. Lleure",
    "cp": "08339",
@@ -249,6 +259,16 @@
    "name": "Oficina de Justícia de Vilassar de Dalt",
    "phone": "937531607",
    "sub": "Jutjats de pau"
+  },
+  {
+   "address": "Carrer de la Mestra Viladrosa, 44",
+   "cat": "Llengua. Comunicació",
+   "cp": "08339",
+   "lat": "41.517777264",
+   "lon": "2.358065461",
+   "name": "Oficina de Català de Vilassar de Dalt (OC)",
+   "phone": "93 753 36 05",
+   "sub": "Oficines de català"
   },
   {
    "address": "C.  Camí de Mataró, 10",
@@ -411,5 +431,5 @@
    "sub": "Punt TIC"
   }
  ],
- "fetched": "2026-12-19T11:58:02+01:00"
+ "fetched": "2026-12-20T12:04:24+01:00"
 }
