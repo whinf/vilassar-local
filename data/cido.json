@@ -1,39 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-20",
-   "group": "A",
-   "kind": "Laboral",
-   "km": 6.3,
-   "org": "Fundació Ticsalut",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Responsable 1 Àrea Intel·ligència Artificial",
-   "url": "https://cido.diba.cat/oposicions/22588842"
-  },
-  {
-   "end": "2026-12-20",
-   "group": "A",
-   "kind": "Laboral",
-   "km": 6.3,
-   "org": "Fundació Ticsalut",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic sènior 1 coordinador de l'àrea de formació i administració de l'Oficina del Delegat de Protecció de Dades (Barcelona)",
-   "url": "https://cido.diba.cat/oposicions/22588798"
-  },
-  {
-   "end": "2026-12-20",
-   "group": "A",
-   "kind": "Laboral",
-   "km": 6.3,
-   "org": "Fundació Ticsalut",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic sènior 1 especialitzat en entitats de recerca per L'Oficina del Delegat de Protecció de Dades (ODPD)",
-   "url": "https://cido.diba.cat/oposicions/22588821"
-  },
-  {
    "end": "2026-12-21",
    "group": "C1",
    "kind": "Laboral temporal",
@@ -419,5 +386,5 @@
    "url": "https://cido.diba.cat/oposicions/17811664"
   }
  ],
- "fetched": "2026-12-20T23:43:40+01:00"
+ "fetched": "2026-12-21T14:27:56+01:00"
 }
