@@ -11,6 +11,14 @@
    },
    {
     "channel": "ajuntament",
+    "id": "9Ryn6fn7_OQ",
+    "published": "2026-12-18",
+    "short": false,
+    "title": "Ple ordinari de 17 de desembre de 2026",
+    "views": 246
+   },
+   {
+    "channel": "ajuntament",
     "id": "lQ3oSwOHwvQ",
     "published": "2026-10-29",
     "short": false,
@@ -19,11 +27,11 @@
    },
    {
     "channel": "ajuntament",
-    "id": "9Ryn6fn7_OQ",
-    "published": "2026-12-18",
+    "id": "kHyUKlsfRH8",
+    "published": "2026-11-27",
     "short": false,
-    "title": "Ple ordinari de 17 de desembre de 2026",
-    "views": 240
+    "title": "Ple ordinari de 26 de novembre de 2026",
+    "views": 207
    },
    {
     "channel": "ajuntament",
@@ -51,14 +59,6 @@
    },
    {
     "channel": "ajuntament",
-    "id": "kHyUKlsfRH8",
-    "published": "2026-11-27",
-    "short": false,
-    "title": "Ple ordinari de 26 de novembre de 2026",
-    "views": 164
-   },
-   {
-    "channel": "ajuntament",
     "id": "0a7R97Xff8U",
     "published": "2026-03-27",
     "short": false,
@@ -79,7 +79,7 @@
     "published": "2026-12-04",
     "short": false,
     "title": "Ple extraordinari de 3 de desembre de 2026",
-    "views": 157
+    "views": 158
    },
    {
     "channel": "ajuntament",
@@ -123,5 +123,5 @@
    }
   ]
  },
- "fetched": "2026-12-21T14:27:56+01:00"
+ "fetched": "2026-12-21T23:43:35+01:00"
 }
