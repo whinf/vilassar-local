@@ -3,19 +3,19 @@
   "videos": [
    {
     "channel": "ajuntament",
-    "id": "6ZNj8OBXTz8",
-    "published": "2026-05-28",
-    "short": false,
-    "title": "Ple ordinari de 28 de maig de 2026",
-    "views": 254
-   },
-   {
-    "channel": "ajuntament",
     "id": "9Ryn6fn7_OQ",
     "published": "2026-12-18",
     "short": false,
     "title": "Ple ordinari de 17 de desembre de 2026",
-    "views": 251
+    "views": 256
+   },
+   {
+    "channel": "ajuntament",
+    "id": "6ZNj8OBXTz8",
+    "published": "2026-05-28",
+    "short": false,
+    "title": "Ple ordinari de 28 de maig de 2026",
+    "views": 255
    },
    {
     "channel": "ajuntament",
@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple ordinari de 26 de novembre de 2026",
-    "views": 215
+    "views": 216
    },
    {
     "channel": "ajuntament",
@@ -55,7 +55,7 @@
     "published": "2026-06-26",
     "short": false,
     "title": "Ple ordinari de 25 de juny de 2026",
-    "views": 190
+    "views": 193
    },
    {
     "channel": "ajuntament",
@@ -103,7 +103,7 @@
     "published": "2026-06-01",
     "short": false,
     "title": "Els serveis de joventut, infància i educació de Vilassar de Dalt.",
-    "views": 106
+    "views": 107
    },
    {
     "channel": "ajuntament",
@@ -123,5 +123,5 @@
    }
   ]
  },
- "fetched": "2026-12-22T13:55:34+01:00"
+ "fetched": "2026-12-22T21:59:58+01:00"
 }
