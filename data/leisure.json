@@ -871,6 +871,21 @@
    "web": "https://www.illafantasia.com"
   },
   {
+   "address": "",
+   "cuisine": "",
+   "group": "nature",
+   "hours": "",
+   "km": "",
+   "lat": 41.5165911,
+   "lon": 2.3588633,
+   "name": "Jardinets d'Anton Feliu",
+   "osm": "way/289710237",
+   "phone": "",
+   "ref": "",
+   "type": "park",
+   "web": ""
+  },
+  {
    "address": "carrer de la Riera de Targa",
    "cuisine": "",
    "group": "nature",
@@ -1201,5 +1216,5 @@
    "web": ""
   }
  ],
- "fetched": "2026-12-21T14:27:56+01:00"
+ "fetched": "2026-12-22T13:55:34+01:00"
 }

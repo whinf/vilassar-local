@@ -1,6 +1,19 @@
 {
  "data": [
   {
+   "company": "Hípica Cal Senyor",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-22",
+   "hours": "Jornada parcial matí (15 hores - jornada mensual)",
+   "salary": [
+    550,
+    700
+   ],
+   "title": "Professor/a d'equitació",
+   "town": "VILASSAR DE DALT",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331115"
+  },
+  {
    "company": "EULEN.SA",
    "contract": "Contracte laboral temporal (1 mesos)",
    "date": "2026-12-18",
@@ -218,19 +231,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327848"
   },
   {
-   "company": "TOYS CENTRE SL",
-   "contract": "Contracte laboral temporal (2 mesos)",
-   "date": "2026-10-22",
-   "hours": "Jornada parcial (20 hores - jornada setmanal)",
-   "salary": [
-    757,
-    757
-   ],
-   "title": "Ajudants/antes de botiga joguines ( campaña nadal) - premia de mar",
-   "town": "PREMIÀ DE MAR",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327462"
-  },
-  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-21",
@@ -355,6 +355,19 @@
    "title": "Tècnics/es per a reparació i manteniment de portes automàtiques",
    "town": "TEIÀ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329939"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-22",
+   "hours": "Jornada parcial (20 hores - jornada setmanal)",
+   "salary": [
+    720,
+    720
+   ],
+   "title": "Cambrer/a 20h setmanals (ref. 35389)",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635389"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -562,19 +575,6 @@
    "title": "Tècnic/a helpdesk it - adm de sistemes - 33347",
    "town": "MATARÓ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633347"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-26",
-   "hours": "Jornada completa",
-   "salary": [
-    2192,
-    2192
-   ],
-   "title": "Mossos/es de magatzem amb discapacitat (ref. 33140)",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633140"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -937,20 +937,7 @@
    "title": "Técnico/a de gestión de incidencias y envíos internacionales",
    "town": "MATARÓ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327687"
-  },
-  {
-   "company": "TOYS CENTRE SL",
-   "contract": "Contracte laboral temporal (2 mesos)",
-   "date": "2026-10-22",
-   "hours": "Jornada parcial (20 hores - jornada setmanal)",
-   "salary": [
-    757,
-    757
-   ],
-   "title": "Ajudants/antes de botiga joguines ( campaña nadal) - mataro",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327461"
   }
  ],
- "fetched": "2026-12-21T23:43:35+01:00"
+ "fetched": "2026-12-22T13:55:34+01:00"
 }

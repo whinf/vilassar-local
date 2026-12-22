@@ -1,39 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-21",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 5.3,
-   "org": "Ajuntament d'Argentona",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Integrador social. Treball als Barris 2026-2027",
-   "url": "https://cido.diba.cat/oposicions/22644079"
-  },
-  {
-   "end": "2026-12-21",
-   "group": "C2",
-   "kind": "Laboral temporal",
-   "km": 5.3,
-   "org": "Ajuntament d'Argentona",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Dinamitzador comunitari. Treball als Barris 2026-2027",
-   "url": "https://cido.diba.cat/oposicions/22644075"
-  },
-  {
-   "end": "2026-12-21",
-   "group": "A2",
-   "kind": "Laboral temporal",
-   "km": 5.3,
-   "org": "Ajuntament d'Argentona",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Mentor laboral. Treball als Barris 2026-2027",
-   "url": "https://cido.diba.cat/oposicions/22644062"
-  },
-  {
    "end": "2026-12-22",
    "group": "A2",
    "kind": "Funcionari",
@@ -386,5 +353,5 @@
    "url": "https://cido.diba.cat/oposicions/17811664"
   }
  ],
- "fetched": "2026-12-21T23:43:35+01:00"
+ "fetched": "2026-12-22T13:55:34+01:00"
 }

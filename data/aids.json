@@ -1698,24 +1698,6 @@
      "entities"
     ]
    },
-   "941903": {
-    "budget": 900000,
-    "checked": "2026-12-16",
-    "end": "2026-12-21",
-    "id": "941903",
-    "level": "AUTONOMICA",
-    "organ": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
-    "purpose": "Agricultura, Pesca y Alimentación",
-    "received": "2026-11-13",
-    "region": "CATALUÑA",
-    "start": "2026-11-30",
-    "term": "",
-    "title": "Ayudas para destinades a subvencionar la compra de productos fitosanitarios a basa de saponines en la lluita contra el Caracol manzana en el Delta del Ebro",
-    "title_ca": "Ajuts destinats a subvencionar la compra de productes fitosanitaris a base de saponines en la lluita contra el cargol poma en el delta de l'Ebre",
-    "who": [
-     "business"
-    ]
-   },
    "941955": {
     "budget": 1000000,
     "checked": "2026-12-18",
@@ -2334,7 +2316,7 @@
    },
    "945551": {
     "budget": 150000,
-    "checked": "2026-12-15",
+    "checked": "2026-12-22",
     "end": "2027-01-26",
     "id": "945551",
     "level": "AUTONOMICA",
@@ -2495,25 +2477,6 @@
     "title": "Ayudas de investigación para la mejora de la formación inicial de maestros y profesorado de secundaria (ARMIF 2026)",
     "title_ca": "Ajuts de recerca per a la millora de la formació inicial de mestres i professorat de secundària (ARMIF 2026)",
     "who": [
-     "entities"
-    ]
-   },
-   "946952": {
-    "budget": 60000,
-    "checked": "2026-12-18",
-    "end": "",
-    "id": "946952",
-    "level": "ESTADO",
-    "organ": "SECRETARÍA GENERAL DE FORMACIÓN PROFESIONAL",
-    "purpose": "Educación",
-    "received": "2026-12-04",
-    "region": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
-    "start": "",
-    "term": "Diez días (10) hábiles contados desde el día siguiente al de la publicación en BOE",
-    "title": "Resolución de concesión directa de una subvención a la federación española de universidades populares (feup), al amparo del real decreto 829/2026, de 14 de octubre",
-    "title_ca": "",
-    "who": [
-     "business",
      "entities"
     ]
    },
@@ -2684,7 +2647,7 @@
    },
    "948287": {
     "budget": 6000000,
-    "checked": "2026-12-15",
+    "checked": "2026-12-22",
     "end": "",
     "id": "948287",
     "level": "ESTADO",
@@ -2702,7 +2665,7 @@
    },
    "948312": {
     "budget": 250000,
-    "checked": "2026-12-15",
+    "checked": "2026-12-22",
     "end": "2027-03-02",
     "id": "948312",
     "level": "AUTONOMICA",
@@ -2722,7 +2685,7 @@
    },
    "948378": {
     "budget": 8960000,
-    "checked": "2026-12-15",
+    "checked": "2026-12-22",
     "end": "2027-12-31",
     "id": "948378",
     "level": "AUTONOMICA",
@@ -2730,7 +2693,7 @@
     "purpose": "Agricultura, Pesca y Alimentación",
     "received": "2026-12-14",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-18",
     "term": "",
     "title": "Ayudas a las líneas del Plan de seguros agrarios 2026 (Agroseguro)",
     "title_ca": "Ajuts a les línies del Pla d'assegurances agràries 2026 (Agroseguro)",
@@ -2740,7 +2703,7 @@
    },
    "948397": {
     "budget": 10000000,
-    "checked": "2026-12-15",
+    "checked": "2026-12-22",
     "end": "2027-01-29",
     "id": "948397",
     "level": "AUTONOMICA",
@@ -2758,7 +2721,7 @@
    },
    "948444": {
     "budget": 130000,
-    "checked": "2026-12-15",
+    "checked": "2026-12-22",
     "end": "2027-01-28",
     "id": "948444",
     "level": "AUTONOMICA",
@@ -2766,7 +2729,7 @@
     "purpose": "Investigación, desarrollo e innovación",
     "received": "2026-12-14",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-18",
     "term": "",
     "title": "Ayudas para proyectos de innovación para la mejora de la calidad docente en materia de violencia de género (INDOVIG 26)",
     "title_ca": "Ajuts per a projectes d'innovació per a la millora de qualitat docent en màteria de violència de gènere (INDOVIG 26)",
@@ -5072,6 +5035,7 @@
    "941563",
    "941599",
    "941797",
+   "941903",
    "941905",
    "941997",
    "942053",
@@ -5254,6 +5218,7 @@
    "946589",
    "946870",
    "946871",
+   "946952",
    "946980",
    "947299",
    "947344",
@@ -5354,5 +5319,5 @@
    "950552"
   ]
  },
- "fetched": "2026-12-21T23:43:35+01:00"
+ "fetched": "2026-12-22T13:55:34+01:00"
 }
