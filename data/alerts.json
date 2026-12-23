@@ -1,4 +1,14 @@
 {
- "data": [],
- "fetched": "2026-12-22T21:59:58+01:00"
+ "data": [
+  {
+   "lines": [
+    "R1"
+   ],
+   "text": {
+    "ca": "Circulació normalitzada.",
+    "es": "Circulación normalizada."
+   }
+  }
+ ],
+ "fetched": "2026-12-23T13:37:12+01:00"
 }

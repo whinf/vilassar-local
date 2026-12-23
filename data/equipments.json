@@ -151,6 +151,16 @@
    "sub": "Educació secundària obligatòria (ESO)"
   },
   {
+   "address": "Plaça de la Vila, 1",
+   "cat": "Emergències. Seguretat",
+   "cp": "08339",
+   "lat": "41.517043174",
+   "lon": "2.358373467",
+   "name": "Policia Local de Vilassar de Dalt",
+   "phone": "93 753 98 38",
+   "sub": "Policies Locals"
+  },
+  {
    "address": "C. Salvador Albert i Riera, 6, Vilassar de Dalt",
    "cat": "Esports. Lleure",
    "cp": "08339",
@@ -251,6 +261,156 @@
    "sub": "Jutjats de pau"
   },
   {
+   "address": "Carrer de la Mestra Viladrosa, 44",
+   "cat": "Llengua. Comunicació",
+   "cp": "08339",
+   "lat": "41.517777264",
+   "lon": "2.358065461",
+   "name": "Oficina de Català de Vilassar de Dalt (OC)",
+   "phone": "93 753 36 05",
+   "sub": "Oficines de català"
+  },
+  {
+   "address": "C.  Camí de Mataró, 10",
+   "cat": "Serveis socials bàsics",
+   "cp": "08339",
+   "lat": "41.51694253",
+   "lon": "2.36280819",
+   "name": "Unitat Bàsica d'Atenció Social Primària. Ajuntament de Vilassar de Dalt",
+   "phone": "937531111",
+   "sub": "Servei bàsic d'atenció social"
+  },
+  {
+   "address": "Pça.de la Vila, 1",
+   "cat": "Serveis socials bàsics",
+   "cp": "08339",
+   "lat": "41.5170639",
+   "lon": "2.3585171",
+   "name": "Servei d'Atenció Domiciliària. Ajuntament de Vilassar de Dalt",
+   "phone": "937509016",
+   "sub": "Servei d'ajuda a domicili"
+  },
+  {
+   "address": "C.  Rafart, 2",
+   "cat": "Serveis socials bàsics",
+   "cp": "08339",
+   "lat": "41.51936042",
+   "lon": "2.36093926",
+   "name": "Casal de Dia",
+   "phone": "937507135",
+   "sub": "Servei de suport als serveis socials bàsics"
+  },
+  {
+   "address": "C.  Camí Elena, 5",
+   "cat": "Serveis socials bàsics",
+   "cp": "08339",
+   "lat": "41.51446413",
+   "lon": "2.36414073",
+   "name": "Ferrer for food",
+   "phone": "934222947",
+   "sub": "Servei de suport als serveis socials bàsics"
+  },
+  {
+   "address": "C.  Manuel Moreno, 30, bxs.",
+   "cat": "Serveis socials bàsics",
+   "cp": "08339",
+   "lat": "41.51628174",
+   "lon": "2.35898944",
+   "name": "Distribució d'aliments Parròquia Sant Genís en Vilssar de Dalt",
+   "phone": "676991774",
+   "sub": "Servei de suport als serveis socials bàsics (Distribució d'aliments)"
+  },
+  {
+   "address": "C.  Àngel Guimerà, 57",
+   "cat": "Serveis socials especialitzats",
+   "cp": "08339",
+   "lat": "41.51880141",
+   "lon": "2.35458207",
+   "name": "Llar Residència per a Persones amb Discapacitat Intel·lectual Torremar",
+   "phone": "937507876",
+   "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
+  },
+  {
+   "address": "C.  Avi Riera, 5, 3er",
+   "cat": "Serveis socials especialitzats",
+   "cp": "08339",
+   "lat": "41.52041221",
+   "lon": "2.35558897",
+   "name": "Llar-residència Can Roure",
+   "phone": "937508610",
+   "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
+  },
+  {
+   "address": "C.  Rafael de Casanovas, 15, bxs",
+   "cat": "Serveis socials especialitzats",
+   "cp": "08339",
+   "lat": "41.51667321",
+   "lon": "2.3617139",
+   "name": "Llar-residència Mª Antonia Besora de Balaguer",
+   "phone": "937507203",
+   "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
+  },
+  {
+   "address": "C.  Àngel Guimerà, 57",
+   "cat": "Serveis socials especialitzats",
+   "cp": "08339",
+   "lat": "41.51880141",
+   "lon": "2.35458207",
+   "name": "Servei de Terapia Ocupacional Torremar",
+   "phone": "937507876",
+   "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
+  },
+  {
+   "address": "C.  Rafael Casanovas, 14",
+   "cat": "Serveis socials especialitzats",
+   "cp": "08339",
+   "lat": "41.51439532",
+   "lon": "2.36030018",
+   "name": "Servei de teràpia ocupacional Adolf Goday i Prats per a persones amb disminució",
+   "phone": "937507116",
+   "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
+  },
+  {
+   "address": "C.  Rafael Casanovas, 14",
+   "cat": "Serveis socials especialitzats",
+   "cp": "08339",
+   "lat": "41.51439532",
+   "lon": "2.36030018",
+   "name": "Servei ocupacional d'inserció Adolf Goday i Prats per a persones amb disminució",
+   "phone": "937507116",
+   "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
+  },
+  {
+   "address": "C.  Torrent Daniel, s/n",
+   "cat": "Serveis socials especialitzats",
+   "cp": "08339",
+   "lat": "41.5209868",
+   "lon": "2.3577706",
+   "name": "Residència Can Tarrida",
+   "phone": "937508756",
+   "sub": "Serveis adreçats a persones amb problemàtica social derivada de malaltia mental"
+  },
+  {
+   "address": "Av. Santa Maria, 18-20",
+   "cat": "Serveis socials especialitzats",
+   "cp": "08339",
+   "lat": "41.51332049",
+   "lon": "2.35852261",
+   "name": "Centre Privat d'Atenció Diürna",
+   "phone": "937539850",
+   "sub": "Serveis adreçats a persones grans amb dependència o risc social"
+  },
+  {
+   "address": "Av. Santa Maria, 18-20",
+   "cat": "Serveis socials especialitzats",
+   "cp": "08339",
+   "lat": "41.51332049",
+   "lon": "2.35852261",
+   "name": "Hospital de Sant Pere",
+   "phone": "937539850",
+   "sub": "Serveis adreçats a persones grans amb dependència o risc social"
+  },
+  {
    "address": "Camí de Can Pons 21",
    "cat": "Societat. Ciutadania. Famílies",
    "cp": "08339",
@@ -271,5 +431,5 @@
    "sub": "Punt TIC"
   }
  ],
- "fetched": "2026-12-22T13:55:34+01:00"
+ "fetched": "2026-12-23T13:37:12+01:00"
 }

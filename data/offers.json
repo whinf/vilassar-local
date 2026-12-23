@@ -14,7 +14,7 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331115"
   },
   {
-   "company": "EULEN.SA",
+   "company": "",
    "contract": "Contracte laboral temporal (1 mesos)",
    "date": "2026-12-18",
    "hours": "Jornada completa",
@@ -24,18 +24,6 @@
    "title": "Personal sociosanitari – tarda – vilassar",
    "town": "VILASSAR DE DALT",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331000"
-  },
-  {
-   "company": "",
-   "contract": "Contracte laboral temporal (1 mesos)",
-   "date": "2026-12-17",
-   "hours": "Jornada completa",
-   "salary": [
-    1497
-   ],
-   "title": "Personal sociosanitari – nits- vilassar",
-   "town": "VILASSAR DE DALT",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330843"
   },
   {
    "company": "",
@@ -101,19 +89,6 @@
    "title": "Acompanyants/acompanyantes familiars – vilassar de mar",
    "town": "VILASSAR DE MAR",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330895"
-  },
-  {
-   "company": "ECOMENJA SL",
-   "contract": "Contracte laboral temporal (1 mesos)",
-   "date": "2026-10-23",
-   "hours": "Jornada parcial (13 hores - jornada setmanal)",
-   "salary": [
-    524,
-    524
-   ],
-   "title": "Monitor/monitora menjador (vilassar de mar) - substitucions",
-   "town": "VILASSAR DE MAR",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327524"
   },
   {
    "company": "Nascor Formación SLU",
@@ -320,19 +295,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327642"
   },
   {
-   "company": "EULEN.SA",
-   "contract": "Contracte laboral temporal (2 mesos)",
-   "date": "2026-10-23",
-   "hours": "Jornada completa",
-   "salary": [
-    1700,
-    1900
-   ],
-   "title": "Vigilante de seguridad eventual noches (cabrera de mar)",
-   "town": "CABRERA DE MAR",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327514"
-  },
-  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-04",
@@ -355,6 +317,19 @@
    "title": "Tècnics/es per a reparació i manteniment de portes automàtiques",
    "town": "TEIÀ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329939"
+  },
+  {
+   "company": "Advance Language Training Services, S.L.",
+   "contract": "Contracte laboral temporal (8 mesos)",
+   "date": "2026-12-23",
+   "hours": "Jornada parcial tarda (2 hores - fix i periòdic de caràcter discontinu)",
+   "salary": [
+    1000,
+    1200
+   ],
+   "title": "Professor/a d'anglès extraescolar - mataró",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331168"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -939,5 +914,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327687"
   }
  ],
- "fetched": "2026-12-22T21:59:58+01:00"
+ "fetched": "2026-12-23T13:37:12+01:00"
 }
