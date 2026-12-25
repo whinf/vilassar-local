@@ -1,23 +1,4 @@
 {
- "data": [
-  {
-   "lines": [
-    "R1"
-   ],
-   "text": {
-    "ca": "Circulació amb demores que poden superar els 15 minuts, i augmentar el seu temps de recorregut en aproximar-se al tram afectat, a causa d'una incidència en la infraestructura entre B. El Clot i St.Adria de Besos.",
-    "es": "Circulación con demoras que pueden superar los 15 minutos, y aumentar su tiempo de recorrido al aproximarse al tramo afectado, a causa de una incidencia en la infraestructura entre B. El Clot y St.Adria de Besos."
-   }
-  },
-  {
-   "lines": [
-    "R1"
-   ],
-   "text": {
-    "ca": "Tren 25680 Maçanet-Massanes 20:09 h - LHospitalet de Llobregat 21:56 h, excepcionalment, no circula avui a causa duna incidència tècnica del mateix tren.",
-    "es": "Tren 25680 Maçanet-Massanes 20:09 h- L´Hospitalet de Llobregat 21:56 h, excepcionalmente en el día de hoy no circula, a causa de una incidencia técnica del propio tren."
-   }
-  }
- ],
- "fetched": "2026-12-24T21:49:07+01:00"
+ "data": [],
+ "fetched": "2026-12-25T13:32:52+01:00"
 }
