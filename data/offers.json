@@ -282,19 +282,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633733"
   },
   {
-   "company": "Empresa sector de la construcció",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-26",
-   "hours": "Jornada intensiva",
-   "salary": [
-    2600,
-    3000
-   ],
-   "title": "PALETA OFICIAL/A 1ª",
-   "town": "CABRERA DE MAR",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327642"
-  },
-  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-04",
@@ -914,5 +901,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327687"
   }
  ],
- "fetched": "2026-12-25T21:48:40+01:00"
+ "fetched": "2026-12-26T12:53:15+01:00"
 }
