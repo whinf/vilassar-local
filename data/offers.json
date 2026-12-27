@@ -129,19 +129,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631090"
   },
   {
-   "company": "GENERALITAT DE CATALUNYA",
-   "contract": "Contracte laboral temporal (1 mesos)",
-   "date": "2026-10-27",
-   "hours": "Jornada completa",
-   "salary": [
-    1653,
-    1653
-   ],
-   "title": "Auxiliar administratiu/iva a centres educatius al maresme (substitució de curta durada)",
-   "town": "PREMIÀ DE DALT",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327672"
-  },
-  {
    "company": "Taller d'Art, Cultura i Creació",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-04",
@@ -886,20 +873,7 @@
    "title": "Tècnic\\a orientació laboral - mataró",
    "town": "MATARÓ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327786"
-  },
-  {
-   "company": "PIMEC micro, petita i mitjana empresa de catalunya",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-27",
-   "hours": "Jornada completa",
-   "salary": [
-    2000,
-    2830
-   ],
-   "title": "Técnico/a de gestión de incidencias y envíos internacionales",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327687"
   }
  ],
- "fetched": "2026-12-26T12:53:15+01:00"
+ "fetched": "2026-12-27T12:59:54+01:00"
 }

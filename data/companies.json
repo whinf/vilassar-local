@@ -70,15 +70,6 @@
     "kind": "new",
     "name": "EL RETROVISOR BARCELONA S.L.",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-194-08"
-   },
-   {
-    "activity": "El diseño, desarrollo, fabricacion de piezas y componentes metalicos y plasticos mediante procesos de estampacion,…",
-    "capital": 3000.0,
-    "date": "2026-08-28",
-    "id": "2026-08-28-396046-new",
-    "kind": "new",
-    "name": "FORNITURAS INNOVACIONES TECNICAS S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-166-08"
    }
   ],
   "known": {
@@ -124,8 +115,8 @@
    "B 668691": "POLEX ACTIUS I INVERSIONS S.L.",
    "B 76268": "PAMASO SL"
   },
-  "last": "2026-12-25",
+  "last": "2026-12-26",
   "since": "2025-11-26"
  },
- "fetched": "2026-12-26T20:38:42+01:00"
+ "fetched": "2026-12-27T12:59:54+01:00"
 }
