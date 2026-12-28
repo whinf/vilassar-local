@@ -1,94 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-23",
-   "group": "A2",
-   "kind": "Laboral temporal",
-   "km": 7.4,
-   "org": "Ajuntament de Mataró",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places del perfil de Tècnic en Anàlisi i Redefinició de Processos dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
-   "url": "https://cido.diba.cat/oposicions/22628261"
-  },
-  {
-   "end": "2026-12-23",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 7.4,
-   "org": "Ajuntament de Mataró",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places del perfil de Tècnic en Ciberseguretat dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
-   "url": "https://cido.diba.cat/oposicions/22628380"
-  },
-  {
-   "end": "2026-12-23",
-   "group": "A2",
-   "kind": "Laboral temporal",
-   "km": 7.4,
-   "org": "Ajuntament de Mataró",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places del perfil de Tècnic en Ciutat i Serveis Urbans Intel·ligents dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
-   "url": "https://cido.diba.cat/oposicions/22628334"
-  },
-  {
-   "end": "2026-12-23",
-   "group": "A2",
-   "kind": "Laboral temporal",
-   "km": 7.4,
-   "org": "Ajuntament de Mataró",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places del perfil de Tècnic en Experiència Ciutadana i Disseny de Serveis dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
-   "url": "https://cido.diba.cat/oposicions/22628308"
-  },
-  {
-   "end": "2026-12-23",
-   "group": "A2",
-   "kind": "Laboral temporal",
-   "km": 7.4,
-   "org": "Ajuntament de Mataró",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places del perfil de Tècnic en Gestió de Productes Digitals dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
-   "url": "https://cido.diba.cat/oposicions/22628359"
-  },
-  {
-   "end": "2026-12-23",
-   "group": "A2",
-   "kind": "Laboral temporal",
-   "km": 7.4,
-   "org": "Ajuntament de Mataró",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places del perfil de Tècnic en Governança de la Dada i Analítica dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
-   "url": "https://cido.diba.cat/oposicions/22628230"
-  },
-  {
-   "end": "2026-12-23",
-   "group": "A2",
-   "kind": "Laboral temporal",
-   "km": 7.4,
-   "org": "Ajuntament de Mataró",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places del perfil de Tècnic en Intel·ligència Artificial i Automatització dins el Programa temporal Mataró Talent: Construïm els serveis públics del futur 2027-2029",
-   "url": "https://cido.diba.cat/oposicions/22628215"
-  },
-  {
-   "end": "2026-12-24",
-   "group": "C1",
-   "kind": "Laboral",
-   "km": 20.0,
-   "org": "Ajuntament de Canet de Mar",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Tècnic auxiliar d'arxiu",
-   "url": "https://cido.diba.cat/oposicions/21613919"
-  },
-  {
    "end": "2026-12-28",
    "group": "A1",
    "kind": "Laboral",
@@ -299,6 +211,17 @@
   },
   {
    "end": "2027-01-12",
+   "group": "C1",
+   "kind": "Funcionari",
+   "km": 12.0,
+   "org": "Ajuntament de Sant Andreu de Llavaneres",
+   "places": 3,
+   "pool": false,
+   "title": "3 places d'Agent de la Policia Local",
+   "url": "https://cido.diba.cat/oposicions/22705562"
+  },
+  {
+   "end": "2027-01-12",
    "group": "Agrupacions professionals",
    "kind": "Laboral temporal",
    "km": 4.0,
@@ -318,6 +241,17 @@
    "pool": true,
    "title": "2 places d'Agent de la Policia Local",
    "url": "https://cido.diba.cat/oposicions/18614960"
+  },
+  {
+   "end": "2027-01-14",
+   "group": "Agrupacions professionals",
+   "kind": "Laboral",
+   "km": 20.0,
+   "org": "Ajuntament de Canet de Mar",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Conserge del Centre Cívic i Cultural Vil·la Flora",
+   "url": "https://cido.diba.cat/oposicions/20650468"
   },
   {
    "end": "2027-01-18",
@@ -397,6 +331,17 @@
    "url": "https://cido.diba.cat/oposicions/21334684"
   },
   {
+   "end": "2027-01-27",
+   "group": "C2",
+   "kind": "Laboral",
+   "km": 26.9,
+   "org": "Ajuntament de Calella - Gestió Viària, SL",
+   "places": 7,
+   "pool": true,
+   "title": "7 places d'Inspector d'estacionaments regulats - agent d'aparcament/gruista",
+   "url": "https://cido.diba.cat/oposicions/22706041"
+  },
+  {
    "end": "2027-01-31",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -430,5 +375,5 @@
    "url": "https://cido.diba.cat/oposicions/17811664"
   }
  ],
- "fetched": "2026-12-23T13:37:12+01:00"
+ "fetched": "2026-12-28T15:46:05+01:00"
 }

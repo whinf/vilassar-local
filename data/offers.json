@@ -65,19 +65,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329458"
   },
   {
-   "company": "Empresa de recollida d'escombraries",
-   "contract": "Contracte laboral temporal (1 mesos)",
-   "date": "2026-12-18",
-   "hours": "Jornada completa",
-   "salary": [
-    1951,
-    1951
-   ],
-   "title": "Peó de rsu incorporació immediata!!!! (torn de nit)(h/d)",
-   "town": "VILASSAR DE MAR",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330940"
-  },
-  {
    "company": "Klousner",
    "contract": "Contracte laboral temporal (5 mesos)",
    "date": "2026-12-17",
@@ -114,19 +101,6 @@
    "title": "Comercial",
    "town": "PREMIÀ DE DALT",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330270"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-28",
-   "hours": "Jornada completa",
-   "salary": [
-    2166,
-    2166
-   ],
-   "title": "Tècnics/ques en manteniment d'equips electromecànics",
-   "town": "PREMIÀ DE DALT",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631090"
   },
   {
    "company": "Taller d'Art, Cultura i Creació",
@@ -291,6 +265,31 @@
    "title": "Tècnics/es per a reparació i manteniment de portes automàtiques",
    "town": "TEIÀ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329939"
+  },
+  {
+   "company": "GRUP D'AUTOMOCIÓ I SERVEIS PRUNA, S.L.",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-28",
+   "hours": "Jornada completa",
+   "salary": [
+    1500
+   ],
+   "title": "Mecánicos/as de mantenimiento",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331252"
+  },
+  {
+   "company": "Residencia i Centre de Dia Sant Marc",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-28",
+   "hours": "Jornada completa",
+   "salary": [
+    1300,
+    1400
+   ],
+   "title": "Tcae (h/m)",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331311"
   },
   {
    "company": "Advance Language Training Services, S.L.",
@@ -860,20 +859,7 @@
    "title": "Auxiliar administrativo/a",
    "town": "MATARÓ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327925"
-  },
-  {
-   "company": "Fundació Intermedia",
-   "contract": "Contracte laboral temporal (12 mesos)",
-   "date": "2026-10-28",
-   "hours": "Jornada completa",
-   "salary": [
-    2473,
-    2473
-   ],
-   "title": "Tècnic\\a orientació laboral - mataró",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327786"
   }
  ],
- "fetched": "2026-12-27T12:59:54+01:00"
+ "fetched": "2026-12-28T15:46:05+01:00"
 }
