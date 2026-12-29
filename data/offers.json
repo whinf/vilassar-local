@@ -90,19 +90,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330619"
   },
   {
-   "company": "SINAMEDIC S.L.",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-04",
-   "hours": "Jornada completa",
-   "salary": [
-    2400,
-    2600
-   ],
-   "title": "Comercial",
-   "town": "PREMIÀ DE DALT",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330270"
-  },
-  {
    "company": "Taller d'Art, Cultura i Creació",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-04",
@@ -822,5 +809,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327933"
   }
  ],
- "fetched": "2026-12-29T01:16:45+01:00"
+ "fetched": "2026-12-29T14:53:28+01:00"
 }
