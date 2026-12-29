@@ -154,19 +154,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327988"
   },
   {
-   "company": "Empresa de serveis personals",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-10-29",
-   "hours": "Jornada parcial (20 hores - jornada setmanal)",
-   "salary": [
-    700,
-    750
-   ],
-   "title": "Operario/ria de limpieza - premià de mar",
-   "town": "PREMIÀ DE MAR",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327848"
-  },
-  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-21",
@@ -833,33 +820,7 @@
    "title": "Personal tècnic de digitalització de documentació d'arxiu",
    "town": "MATARÓ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327933"
-  },
-  {
-   "company": "VINCLE, Associació per la recerca i l'acció social",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-29",
-   "hours": "Jornada intensiva",
-   "salary": [
-    2000,
-    2200
-   ],
-   "title": "Mediador/a 37,5 hores",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327847"
-  },
-  {
-   "company": "ESPAIS MATARÓ SL",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-29",
-   "hours": "Jornada parcial matí (20 hores - jornada setmanal)",
-   "salary": [
-    1200,
-    1200
-   ],
-   "title": "Auxiliar administrativo/a",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327925"
   }
  ],
- "fetched": "2026-12-28T15:46:05+01:00"
+ "fetched": "2026-12-29T01:16:45+01:00"
 }
