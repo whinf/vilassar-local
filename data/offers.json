@@ -16,18 +16,6 @@
   {
    "company": "",
    "contract": "Contracte laboral temporal (1 mesos)",
-   "date": "2026-12-18",
-   "hours": "Jornada completa",
-   "salary": [
-    1650
-   ],
-   "title": "Personal sociosanitari – tarda – vilassar",
-   "town": "VILASSAR DE DALT",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331000"
-  },
-  {
-   "company": "",
-   "contract": "Contracte laboral temporal (1 mesos)",
    "date": "2026-12-11",
    "hours": "Jornada intensiva",
    "salary": [
@@ -128,19 +116,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632739"
   },
   {
-   "company": "Jusad assitencia",
-   "contract": "Contracte laboral temporal (9 mesos)",
-   "date": "2026-10-30",
-   "hours": "Jornada parcial (9 hores - jornada setmanal)",
-   "salary": [
-    396,
-    1629
-   ],
-   "title": "Trabajador/a familiar en premia de mar",
-   "town": "PREMIÀ DE MAR",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327988"
-  },
-  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-21",
@@ -239,6 +214,18 @@
    "title": "Tècnics/es per a reparació i manteniment de portes automàtiques",
    "town": "TEIÀ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329939"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (11 mesos)",
+   "date": "2026-12-30",
+   "hours": "Jornada completa",
+   "salary": [
+    1223
+   ],
+   "title": "Gerocultor/a (ref. 35829)",
+   "town": "MATARÓ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635829"
   },
   {
    "company": "GRUP D'AUTOMOCIÓ I SERVEIS PRUNA, S.L.",
@@ -794,20 +781,7 @@
    "title": "Administratiu/iva comercial (ref.31371)",
    "town": "MATARÓ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328022"
-  },
-  {
-   "company": "L'ÀGORA AGROECOLÒGICA SCCL",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-30",
-   "hours": "Jornada completa",
-   "salary": [
-    3333,
-    3333
-   ],
-   "title": "Personal tècnic de digitalització de documentació d'arxiu",
-   "town": "MATARÓ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327933"
   }
  ],
- "fetched": "2026-12-29T22:54:15+01:00"
+ "fetched": "2026-12-30T14:05:23+01:00"
 }
