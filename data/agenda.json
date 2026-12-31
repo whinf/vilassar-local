@@ -14,6 +14,17 @@
    },
    {
     "category": "Música",
+    "end": "2027-01-01",
+    "free": false,
+    "place": "La Massa Teatre",
+    "source": "gencat",
+    "start": "2027-01-01",
+    "time": "19 h",
+    "title": "Orquestra Simfònica Sant Cugat",
+    "url": ""
+   },
+   {
+    "category": "Música",
     "end": "2027-01-24",
     "free": false,
     "place": "La Massa Teatre",
@@ -35,5 +46,5 @@
    }
   ]
  },
- "fetched": "2026-12-31T14:25:35+01:00"
+ "fetched": "2026-12-31T22:29:59+01:00"
 }
