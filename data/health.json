@@ -1,15 +1,15 @@
 {
  "agenda": {
-  "last_ok": "2027-01-01T14:54:26+01:00"
+  "last_ok": "2027-01-01T22:48:05+01:00"
  },
  "aids": {
-  "last_ok": "2027-01-01T14:54:26+01:00"
+  "last_ok": "2027-01-01T22:48:05+01:00"
  },
  "air": {
-  "last_ok": "2027-01-01T14:54:26+01:00"
+  "last_ok": "2027-01-01T22:48:05+01:00"
  },
  "alerts": {
-  "last_ok": "2027-01-01T14:54:26+01:00"
+  "last_ok": "2027-01-01T22:48:05+01:00"
  },
  "chargers": {
   "last_ok": "2027-01-01T14:54:26+01:00"
@@ -19,6 +19,7 @@
   "last_ok": "2026-12-29T22:54:15+01:00"
  },
  "companies": {
+  "last_error": "https://www.boe.es/datosabiertos/api/borme/sumario/20270101: <urlopen error timed out>",
   "last_ok": "2027-01-01T14:54:26+01:00"
  },
  "contracts": {
@@ -32,10 +33,11 @@
   "last_ok": "2026-12-02T10:21:55+01:00"
  },
  "leisure": {
+  "last_error": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A90%5D%3B%0Aarea%5B%22boundary%22%3D%22administrative%22%5D%5B%22admin_level% | https://overpass.private.coffee/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A90%5D%3B%0Aarea%5B%22boundary%22%3D%22administrative%22%5D%5B%22a",
   "last_ok": "2026-12-31T22:29:59+01:00"
  },
  "light": {
-  "last_ok": "2027-01-01T14:54:26+01:00"
+  "last_ok": "2027-01-01T22:48:05+01:00"
  },
  "nightlife": {
   "last_ok": "2027-01-01T14:54:26+01:00"
@@ -44,12 +46,12 @@
   "last_ok": "2027-01-01T14:54:26+01:00"
  },
  "pharmacy": {
-  "last_ok": "2026-12-31T22:29:59+01:00"
+  "last_ok": "2027-01-01T22:48:05+01:00"
  },
  "social": {
-  "last_ok": "2027-01-01T14:54:26+01:00"
+  "last_ok": "2027-01-01T22:48:05+01:00"
  },
  "weather": {
-  "last_ok": "2027-01-01T14:54:26+01:00"
+  "last_ok": "2027-01-01T22:48:05+01:00"
  }
 }
